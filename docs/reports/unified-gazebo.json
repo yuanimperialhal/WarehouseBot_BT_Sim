@@ -1,0 +1,30 @@
+{
+  "status": "SUCCESS",
+  "seconds": 95.675,
+  "transport": "RETURN_HOME delivered=true",
+  "inspection": "RETURN_HOME report=\"/tmp/behavior_tree_unified/data/reports/mission_1795792720608120663.txt\" photo_A=\"/tmp/behavior_tree_unified/data/photos/A/photo_1795792688608386242.jpg\" photo_B=\"/tmp/behavior_tree_unified/data/photos/B/photo_1795792705608256946.jpg\" error=\"\"",
+  "inspection_queued": true,
+  "duplicate_same_result": true,
+  "single_center": true,
+  "photos": [
+    {
+      "path": "/tmp/behavior_tree_unified/data/photos/A/photo_1795792688608386242.jpg",
+      "shape": [
+        240,
+        320,
+        3
+      ]
+    },
+    {
+      "path": "/tmp/behavior_tree_unified/data/photos/B/photo_1795792705608256946.jpg",
+      "shape": [
+        240,
+        320,
+        3
+      ]
+    }
+  ],
+  "report": "/tmp/behavior_tree_unified/data/reports/mission_1795792720608120663.txt",
+  "camera_frames": 479,
+  "launch_exit": 0
+}

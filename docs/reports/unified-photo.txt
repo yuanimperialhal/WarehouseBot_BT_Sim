@@ -1,0 +1,16 @@
+Internal ctest changing into directory: /tmp/behavior_tree_unified/build/behavior_tree_ros
+Test project /tmp/behavior_tree_unified/build/behavior_tree_ros
+    Start 1: ros_photo_success
+1/5 Test #1: ros_photo_success ................   Passed    0.28 sec
+    Start 2: ros_photo_missing
+2/5 Test #2: ros_photo_missing ................   Passed    3.20 sec
+    Start 3: ros_photo_stale
+3/5 Test #3: ros_photo_stale ..................   Passed    0.59 sec
+    Start 4: ros_photo_invalid_folder
+4/5 Test #4: ros_photo_invalid_folder .........   Passed    0.28 sec
+    Start 5: ros_photo_restart
+5/5 Test #5: ros_photo_restart ................   Passed    0.60 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   4.96 sec

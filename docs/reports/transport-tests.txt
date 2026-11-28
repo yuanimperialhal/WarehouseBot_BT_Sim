@@ -1,0 +1,3 @@
+.......................                                                  [100%]
+---------- generated xml file: /tmp/bt_migration_transport_tests.xml -----------
+23 passed in 118.70s (0:01:58)

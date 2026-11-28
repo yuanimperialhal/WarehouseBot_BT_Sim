@@ -1,0 +1,3 @@
+Tree status: SUCCESS
+A photo: /tmp/behavior_tree_unified/data/photos/A/photo_1795792688608386242.jpg
+B photo: /tmp/behavior_tree_unified/data/photos/B/photo_1795792705608256946.jpg

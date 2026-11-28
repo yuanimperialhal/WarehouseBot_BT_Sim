@@ -1,0 +1,820 @@
+--- stages/03_ros2_integration/src/CMakeLists.txt
++++ src/behavior_tree_ros/CMakeLists.txt
+@@ -14,10 +14,10 @@
+ find_package(OpenCV REQUIRED COMPONENTS core imgcodecs)
+ 
+ # The inspection runner and the transport runner use the same Nav2 action node.
+-add_library(move_robot SHARED move_robot.cpp)
++add_library(move_robot SHARED src/move_robot.cpp)
+ target_compile_features(move_robot PUBLIC cxx_std_17)
+ target_include_directories(move_robot PUBLIC
+-  "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>"
++  "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include/${PROJECT_NAME}>"
+   "$<INSTALL_INTERFACE:include/${PROJECT_NAME}>")
+ target_link_libraries(move_robot PUBLIC
+   BT::behaviortree_cpp_v3
+@@ -28,14 +28,38 @@
+   ARCHIVE DESTINATION lib
+   LIBRARY DESTINATION lib
+   RUNTIME DESTINATION bin)
+-install(FILES move_robot.hpp DESTINATION include/${PROJECT_NAME})
++install(FILES include/${PROJECT_NAME}/move_robot.hpp DESTINATION include/${PROJECT_NAME})
+ ament_export_targets(export_move_robot HAS_LIBRARY_TARGET)
+ ament_export_dependencies(behaviortree_cpp_v3 rclcpp rclcpp_action nav2_msgs)
+ 
+-add_executable(ros_tree main.cpp check_station.cpp take_photo.cpp mission_report.cpp)
++# Reuse the original inspection node implementations in both course runner and
++# the central task server. This only changes their build/link organization.
++add_library(inspection_nodes SHARED src/check_station.cpp src/take_photo.cpp src/mission_report.cpp)
++target_compile_features(inspection_nodes PUBLIC cxx_std_17)
++target_include_directories(inspection_nodes PUBLIC
++  "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include/${PROJECT_NAME}>"
++  "$<INSTALL_INTERFACE:include/${PROJECT_NAME}>")
++target_link_libraries(inspection_nodes PUBLIC
++  BT::behaviortree_cpp_v3 rclcpp::rclcpp
++  std_srvs::std_srvs__rosidl_typesupport_cpp
++  sensor_msgs::sensor_msgs__rosidl_typesupport_cpp
++  cv_bridge::cv_bridge opencv_imgcodecs)
++install(TARGETS inspection_nodes EXPORT export_inspection_nodes
++  ARCHIVE DESTINATION lib LIBRARY DESTINATION lib RUNTIME DESTINATION bin)
++install(FILES
++  include/${PROJECT_NAME}/check_station.hpp
++  include/${PROJECT_NAME}/take_photo.hpp
++  include/${PROJECT_NAME}/mission_report.hpp
++  include/${PROJECT_NAME}/trace_task.hpp
++  DESTINATION include/${PROJECT_NAME})
++ament_export_targets(export_inspection_nodes HAS_LIBRARY_TARGET)
++ament_export_dependencies(std_srvs sensor_msgs cv_bridge OpenCV)
++
++add_executable(ros_tree src/main.cpp)
+ target_compile_features(ros_tree PRIVATE cxx_std_17)
+ target_link_libraries(ros_tree PRIVATE
+   move_robot
++  inspection_nodes
+   BT::behaviortree_cpp_v3
+   ament_index_cpp::ament_index_cpp
+   rclcpp::rclcpp
+@@ -51,14 +75,14 @@
+ 
+ # Lesson 22: learner-created executor/callback-group experiment.
+ # The source is added by the learner; existing targets remain buildable meanwhile.
+-if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/executor_lab.cpp")
+-  add_executable(executor_lab executor_lab.cpp)
++if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/src/executor_lab.cpp")
++  add_executable(executor_lab src/executor_lab.cpp)
+   target_compile_features(executor_lab PRIVATE cxx_std_17)
+   target_link_libraries(executor_lab PRIVATE rclcpp::rclcpp)
+   install(TARGETS executor_lab DESTINATION lib/${PROJECT_NAME})
+ endif()
+ 
+-install(FILES main_tree.xml DESTINATION share/${PROJECT_NAME})
++install(FILES trees/main_tree.xml DESTINATION share/${PROJECT_NAME})
+ install(DIRECTORY launch config DESTINATION share/${PROJECT_NAME})
+ install(PROGRAMS tests/mock_station.py DESTINATION lib/${PROJECT_NAME} RENAME mock_station)
+ install(PROGRAMS tests/mock_navigation.py DESTINATION lib/${PROJECT_NAME} RENAME mock_navigation)
+@@ -70,9 +94,9 @@
+ if(BUILD_TESTING)
+   find_package(Python3 REQUIRED COMPONENTS Interpreter)
+   enable_testing()
+-  add_executable(test_take_photo tests/test_take_photo.cpp take_photo.cpp)
++  add_executable(test_take_photo tests/test_take_photo.cpp src/take_photo.cpp)
+   target_compile_features(test_take_photo PRIVATE cxx_std_17)
+-  target_include_directories(test_take_photo PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
++  target_include_directories(test_take_photo PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include/${PROJECT_NAME})
+   target_link_libraries(test_take_photo PRIVATE
+     BT::behaviortree_cpp_v3
+     rclcpp::rclcpp
+--- stages/03_ros2_integration/src/launch/nav2_lesson.launch.py
++++ src/behavior_tree_ros/launch/nav2_lesson.launch.py
+@@ -29,6 +29,7 @@
+                 'use_rviz': LaunchConfiguration('use_rviz'),
+                 'rviz_config_file': LaunchConfiguration('rviz_config_file'),
+                 'headless': 'True',
++                'use_composition': 'False',
+                 'use_sim_time': 'true',
+                 'params_file': os.path.join(own, 'config', 'nav2_lesson.yaml'),
+                 'x_pose': '-2.0', 'y_pose': '-0.5',
+--- stages/03_ros2_integration/src/launch/warehouse_scene.launch.py
++++ src/behavior_tree_ros/launch/warehouse_scene.launch.py
+@@ -1,5 +1,6 @@
+ """One-command visual classroom: Nav2 simulation, BT log markers and buttons."""
+ import os
++from typing import List
+ from ament_index_python.packages import get_package_share_directory
+ from launch import LaunchDescription
+ from launch.actions import DeclareLaunchArgument, EmitEvent, IncludeLaunchDescription, RegisterEventHandler, SetEnvironmentVariable
+@@ -9,6 +10,7 @@
+ from launch.launch_description_sources import PythonLaunchDescriptionSource
+ from launch.substitutions import LaunchConfiguration
+ from launch_ros.actions import Node
++from launch_ros.parameter_descriptions import ParameterValue
+ 
+ 
+ def generate_launch_description():
+@@ -20,6 +22,10 @@
+         DeclareLaunchArgument('gazebo_port', default_value='11375'),
+         DeclareLaunchArgument('use_rviz', default_value='true'),
+         DeclareLaunchArgument('use_panel', default_value='true'),
++        DeclareLaunchArgument('runner_logger', default_value='behavior_tree_runner'),
++        DeclareLaunchArgument('station_names', default_value='["START", "WAREHOUSE"]'),
++        DeclareLaunchArgument('station_x', default_value='[-2.0, 1.5]'),
++        DeclareLaunchArgument('station_y', default_value='[-0.5, -0.55]'),
+         SetEnvironmentVariable('ROS_DOMAIN_ID', LaunchConfiguration('domain_id')),
+         SetEnvironmentVariable('ROS_LOCALHOST_ONLY', '1'),
+         SetEnvironmentVariable('FASTRTPS_DEFAULT_PROFILES_FILE', os.path.join(own, 'config', 'fastdds_scene.xml')),
+@@ -31,7 +37,11 @@
+                               'rviz_config_file': os.path.join(own, 'config', 'nav2_scene.rviz'),
+                               'station_delay_ms': '800'}.items()),
+         Node(package='behavior_tree_ros', executable='bt_scene_observer', output='screen',
+-             parameters=[{'use_sim_time': True, 'board_y': -3.3}]),
++             parameters=[{'use_sim_time': True, 'board_y': -3.3,
++                          'runner_logger': LaunchConfiguration('runner_logger'),
++                          'station_names': ParameterValue(LaunchConfiguration('station_names'), value_type=List[str]),
++                          'station_x': ParameterValue(LaunchConfiguration('station_x'), value_type=List[float]),
++                          'station_y': ParameterValue(LaunchConfiguration('station_y'), value_type=List[float])}]),
+         panel,
+         RegisterEventHandler(OnProcessExit(target_action=panel,
+             on_exit=[EmitEvent(event=Shutdown(reason='Teaching control panel closed'))])),
+--- stages/03_ros2_integration/src/main.cpp
++++ src/behavior_tree_ros/src/main.cpp
+@@ -331,6 +331,16 @@
+     const auto xml_path = ament_index_cpp::get_package_share_directory("behavior_tree_ros") + "/main_tree.xml";
+ 
+     auto blackboard = BT::Blackboard::create();
++    // 迁移适配：只把原 XML 常量接到 YAML，执行流程不变。
++    blackboard->set("station_a_x", node->declare_parameter<double>("station_a_x", 1.5));
++    blackboard->set("station_a_y", node->declare_parameter<double>("station_a_y", -0.55));
++    blackboard->set("station_b_x", node->declare_parameter<double>("station_b_x", -1.0));
++    blackboard->set("station_b_y", node->declare_parameter<double>("station_b_y", -0.5));
++    blackboard->set("home_x", node->declare_parameter<double>("home_x", -2.0));
++    blackboard->set("home_y", node->declare_parameter<double>("home_y", -0.5));
++    blackboard->set("photo_a_directory", node->declare_parameter<string>("photo_a_directory", "/tmp/bt_inspection/A"));
++    blackboard->set("photo_b_directory", node->declare_parameter<string>("photo_b_directory", "/tmp/bt_inspection/B"));
++    const auto report_directory = node->declare_parameter<string>("report_directory", "reports");
+     blackboard->set("photo_A", std::string{});
+     blackboard->set("photo_B", std::string{});
+ 
+@@ -361,7 +371,7 @@
+             mission_running = false;
+ 
+             try {
+-                const auto path = saveMissionReport(status, blackboard, "reports");
++                const auto path = saveMissionReport(status, blackboard, report_directory);
+                 RCLCPP_INFO(node->get_logger(), "Report: saved %s", path.c_str());
+             }
+             catch (const std::exception& error) {
+--- stages/03_ros2_integration/src/main_tree.xml
++++ src/behavior_tree_ros/trees/main_tree.xml
+@@ -5,14 +5,14 @@
+             <Sequence>
+                 <CheckStation/>
+                 <TraceTask name="A">
+-                    <SubTreePlus ID="InspectPoint" x="1.5" y="-0.55" folder="/tmp/bt_inspection/A" photo="{photo_A}"/>
++                    <SubTreePlus ID="InspectPoint" x="{station_a_x}" y="{station_a_y}" folder="{photo_a_directory}" home_x="{home_x}" home_y="{home_y}" photo="{photo_A}"/>
+                 </TraceTask>
+ 
+                 <TraceTask name="B">
+-                    <SubTreePlus ID="InspectPoint" x="-1.0" y="-0.5" folder="/tmp/bt_inspection/B" photo="{photo_B}"/>
++                    <SubTreePlus ID="InspectPoint" x="{station_b_x}" y="{station_b_y}" folder="{photo_b_directory}" home_x="{home_x}" home_y="{home_y}" photo="{photo_B}"/>
+                 </TraceTask>
+                 
+-                <MoveRobot name="ReturnHome" x="-2.0" y="-0.5"/>
++                <MoveRobot name="ReturnHome" x="{home_x}" y="{home_y}"/>
+             </Sequence>
+         </ReactiveSequence>
+     </BehaviorTree>
+@@ -23,7 +23,7 @@
+             <Fallback>
+                 <TakePhoto folder="{folder}" photo_path="{photo}"/>
+                 <Sequence>
+-                    <MoveRobot name="ReturnAfterPhotoFailure" x="-2.0" y="-0.5"/>
++                    <MoveRobot name="ReturnAfterPhotoFailure" x="{home_x}" y="{home_y}"/>
+                     <AlwaysFailure/>
+                 </Sequence>
+             </Fallback>
+--- stages/03_ros2_integration/src/mission_report.cpp
++++ src/behavior_tree_ros/src/mission_report.cpp
+@@ -36,4 +36,39 @@
+ 
+     return path.string();
+ 
+-}+}
++
++string saveRouteMissionReport(BT::NodeStatus status,
++                             const string& task_id,
++                             const vector<string>& route,
++                             const vector<string>& photos,
++                             const string& folder)
++{
++    if (route.size() != photos.size()) throw invalid_argument("Inspection route/photo count mismatch");
++    const auto directory = fs::absolute(folder);
++    fs::create_directories(directory);
++    const auto id = chrono::system_clock::now().time_since_epoch().count();
++    const auto path = directory / ("mission_" + to_string(id) + ".txt");
++    ofstream file(path);
++    if (!file) throw runtime_error("Cannot open report: " + path.string());
++
++    string photo_a, photo_b;
++    for (size_t index = 0; index < route.size(); ++index) {
++        if (photos[index].empty()) continue;
++        if (route[index] == "A") photo_a = photos[index];
++        if (route[index] == "B") photo_b = photos[index];
++    }
++    file << "Tree status: " << BT::toStr(status) << '\n';
++    file << "Task ID: " << task_id << '\n';
++    // Preserve these labels for callers of the former A/B result contract.
++    file << "A photo: " << (photo_a.empty() ? "NO_PHOTO" : photo_a) << '\n';
++    file << "B photo: " << (photo_b.empty() ? "NO_PHOTO" : photo_b) << '\n';
++    file << "Visit count: " << route.size() << '\n';
++    for (size_t index = 0; index < route.size(); ++index) {
++        file << "Visit " << index + 1 << ' ' << route[index] << " photo: "
++             << (photos[index].empty() ? "NO_PHOTO" : photos[index]) << '\n';
++    }
++    file.close();
++    if (!file) throw runtime_error("Cannot finish report: " + path.string());
++    return path.string();
++}
+--- stages/03_ros2_integration/src/mission_report.hpp
++++ src/behavior_tree_ros/include/behavior_tree_ros/mission_report.hpp
+@@ -1,6 +1,7 @@
+ #pragma once
+ 
+ #include <string>
++#include <vector>
+ #include <behaviortree_cpp_v3/basic_types.h>
+ #include <behaviortree_cpp_v3/blackboard.h>
+ 
+@@ -8,4 +9,12 @@
+ 
+ string saveMissionReport(BT::NodeStatus status,
+                              const BT::Blackboard::Ptr& blackboard,
+-                             const std::string& folder);+                             const std::string& folder);
++
++// Ordered evidence for the configurable central inspection route. The original
++// two-point report function above remains available to the standalone runner.
++std::string saveRouteMissionReport(BT::NodeStatus status,
++                                  const std::string& task_id,
++                                  const std::vector<std::string>& route,
++                                  const std::vector<std::string>& photos,
++                                  const std::string& folder);
+--- stages/03_ros2_integration/src/tests/bt_scene_observer.py
++++ src/behavior_tree_ros/tests/bt_scene_observer.py
+@@ -1,6 +1,7 @@
+ #!/usr/bin/env python3
+ """RViz teaching markers from /rosout. Sends no navigation, velocity or battery data."""
+ import rclpy
++import math
+ from rclpy.node import Node
+ from rclpy.qos import QoSProfile, ReliabilityPolicy, DurabilityPolicy
+ from rcl_interfaces.msg import Log
+@@ -23,6 +24,14 @@
+             self.declare_parameter(name, value)
+         self.declare_parameter('frame_id', 'map')
+         self.declare_parameter('runner_logger', 'behavior_tree_runner')
++        self.declare_parameter('station_names', ['START', 'WAREHOUSE'])
++        self.declare_parameter('station_x', [self.value('start_x'), 1.5])
++        self.declare_parameter('station_y', [self.value('start_y'), -0.55])
++        names, xs, ys = (self.value(key) for key in ('station_names', 'station_x', 'station_y'))
++        if not names or len(names) != len(xs) or len(names) != len(ys):
++            raise ValueError('Station marker names and coordinates must have equal nonzero lengths')
++        if any(not math.isfinite(value) for value in [*xs, *ys]):
++            raise ValueError('Station marker coordinates must be finite')
+         self.state = SceneState()
+         output_qos = QoSProfile(depth=1, reliability=ReliabilityPolicy.RELIABLE,
+                                 durability=DurabilityPolicy.TRANSIENT_LOCAL)
+@@ -74,12 +83,12 @@
+                                          color=(0.05, 0.05, 0.08), size=0.18)]
+         markers.append(self.label(30, x, y - 2.15, 0.2, self.state.detail, size=0.14))
+         markers.append(self.label(31, x, y - 2.5, 0.2, 'Log-derived teaching hints; not full BT introspection', size=0.11))
+-        for index, (name, px, py, color) in enumerate([
+-                ('START', self.value('start_x'), self.value('start_y'), (0.2, 0.7, 1.0)),
+-                ('WAREHOUSE', 1.5, -0.55, (0.7, 0.3, 1.0))]):
+-            target = self.marker(40 + index, Marker.CYLINDER, px, py, 0.02, color)
++        for index, (name, px, py) in enumerate(zip(
++                self.value('station_names'), self.value('station_x'), self.value('station_y'))):
++            color = (0.2, 0.7, 1.0) if index == 0 else (0.7, 0.3, 1.0)
++            target = self.marker(1000 + 2 * index, Marker.CYLINDER, px, py, 0.02, color)
+             target.scale.x, target.scale.y, target.scale.z = 0.4, 0.4, 0.04
+-            markers += [target, self.label(50 + index, px, py + 0.35, 0.35, name, color, 0.22)]
++            markers += [target, self.label(1001 + 2 * index, px, py + 0.35, 0.35, name, color, 0.22)]
+         self.publisher.publish(MarkerArray(markers=markers))
+ 
+ 
+--- stages/03_ros2_integration/src/tests/scene_state.py
++++ src/behavior_tree_ros/tests/scene_state.py
+@@ -14,8 +14,23 @@
+ 
+ def reduce_log(state, message):
+     """Return display state. Ignore unknown messages and retain no raw log history."""
++    # The unified server logs each executing order separately from queued orders.
++    if message.startswith('['):
++        if re.fullmatch(r'\[.+\] (?:INSPECTION START visits=\d+ -> HOME|START \S+ -> \S+)', message):
++            return SceneState(tree='RUNNING', detail='Task started')
++        if re.match(r'\[.+\] CANCELED \S+ (?:report|delivered)=', message):
++            return replace(state, tree='HALTED', detail='Task canceled')
++    if message.startswith('FINISHED '):
++        # A completed navigation leg is insufficient. Wait for the order result.
++        result = re.match(r'FINISHED .+ (SUCCEEDED|FAILED) \S+ (?:report|delivered)=', message)
++        if result:
++            if result[1] == 'SUCCEEDED':
++                return replace(state, tree='SUCCESS', detail='Task succeeded')
++            return replace(state, tree='FAILURE', detail='Task failed')
++
+     if message == 'Waiting for battery...':
+-        return SceneState(detail='Waiting for first battery message')
++        return replace(state if state.tree == 'RUNNING' else SceneState(),
++                       detail='Waiting for first battery message')
+ 
+     battery = re.fullmatch(r'Battery: ([0-9.]+)% -> (OK|LOW)', message)
+     battery_error = message in ('Battery data stale -> FAILURE', 'Invalid battery value -> FAILURE')
+--- stages/03_ros2_integration/src/tests/test_inspection_launch.py
++++ src/behavior_tree_ros/tests/test_inspection_launch.py
+@@ -6,6 +6,7 @@
+ import contextlib
+ import os
+ from pathlib import Path
++from ament_index_python.packages import get_package_prefix, get_package_share_directory
+ import resource
+ import signal
+ import subprocess
+@@ -28,11 +29,10 @@
+ 
+ # Works from the project test directory and from the tutor's temporary draft.
+ _here = Path(__file__).resolve()
+-WS = (_here.parents[2] if _here.parent.name == 'tests' else
+-      Path('/home/tubroyuan/Codex_training/Behavior_Tree/stages/03_ros2_integration'))
+-SHARE = WS / 'install_relearn/behavior_tree_ros/share/behavior_tree_ros'
+-BINARY = WS / 'install_relearn/behavior_tree_ros/lib/behavior_tree_ros/ros_tree'
+-sys.path.insert(0, str(WS / 'src/tests'))
++SOURCE = _here.parents[1]
++SHARE = Path(get_package_share_directory('behavior_tree_ros'))
++BINARY = Path(get_package_prefix('behavior_tree_ros')) / 'lib/behavior_tree_ros/ros_tree'
++sys.path.insert(0, str(_here.parent))
+ from test_ros_service import CapturedProcess
+ 
+ 
+@@ -66,9 +66,9 @@
+         self.assertFalse(any('component_container' in r[0] or r[0] == 'scene_control' for r in records))
+         self.assertTrue(all(r[2] == '77' for r in records))
+         self.assertEqual((SHARE / 'config/inspection.yaml').read_bytes(),
+-                         (WS / 'src/config/inspection.yaml').read_bytes())
++                         (SOURCE / 'config/inspection.yaml').read_bytes())
+         self.assertEqual((SHARE / 'launch/inspection_system.launch.py').read_bytes(),
+-                         (WS / 'src/launch/inspection_system.launch.py').read_bytes())
++                         (SOURCE / 'launch/inspection_system.launch.py').read_bytes())
+ 
+     @contextlib.contextmanager
+     def idle_runner(self, config, domain):
+--- stages/03_ros2_integration/src/tests/test_scene_state.py
++++ src/behavior_tree_ros/tests/test_scene_state.py
+@@ -10,6 +10,31 @@
+ 
+ 
+ class StateTests(unittest.TestCase):
++    def test_unified_inspection_then_transport(self):
++        state = apply(['[I1] INSPECTION START visits=3 -> HOME', 'Waiting for battery...'])
++        self.assertEqual(state.tree, 'RUNNING')
++        state = apply(['Battery: 80.0% -> OK', 'Station: checking...', 'Station: ready -> SUCCESS',
++                       'Move: result -> SUCCESS'], state)
++        self.assertEqual((state.move, state.tree), ('SUCCESS', 'RUNNING'))
++        state = reduce_log(state, 'FINISHED I1 SUCCEEDED RETURN_HOME report="/tmp/report" photo_count=3')
++        self.assertEqual(state.tree, 'SUCCESS')
++        state = reduce_log(state, '[T1] START C -> A')
++        self.assertEqual((state.battery, state.station, state.move, state.tree),
++                         ('IDLE', 'IDLE', 'IDLE', 'RUNNING'))
++        state = apply(['Move: goal accepted', 'Move: result -> SUCCESS',
++                       'FINISHED T1 SUCCEEDED RETURN_HOME delivered=true'], state)
++        self.assertEqual((state.move, state.tree), ('SUCCESS', 'SUCCESS'))
++
++    def test_unified_failure_active_cancel_and_queued_cancel(self):
++        running = apply(['[job 2] START C -> A', 'Move: goal accepted'])
++        self.assertIs(reduce_log(running, '[other] CANCELED while queued'), running)
++        self.assertIs(reduce_log(running, 'EXISTING other SUCCEEDED'), running)
++        self.assertEqual(reduce_log(running, '[job 2] CANCELING').tree, 'RUNNING')
++        self.assertEqual(reduce_log(running, '[job 2] CANCELED GO_PICKUP delivered=false').tree, 'HALTED')
++        self.assertEqual(reduce_log(running, 'FINISHED job 2 FAILED GO_PICKUP delivered=false').tree, 'FAILURE')
++        self.assertEqual(reduce_log(running, 'FINISHED job 2 FAILED REPORT_SAVE_FAILED report=""').tree,
++                         'FAILURE')
++
+     def test_successful_run(self):
+         state = apply(['Battery: 80.0% -> OK', 'Station: checking...',
+                        'Station: request sent -> RUNNING', 'Station: station ready -> SUCCESS',
+--- stages/03_ros2_integration/src/tests/trace_task/CMakeLists.txt
++++ src/behavior_tree_ros/tests/trace_task/CMakeLists.txt
+@@ -7,7 +7,7 @@
+ 
+ # If archived in src/tests/trace_task, this default resolves to the real src/.
+ # For an independent /tmp build, provide -DTRACE_TASK_SOURCE_DIR=/path/to/src.
+-set(TRACE_TASK_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../.." CACHE PATH
++set(TRACE_TASK_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../../include/behavior_tree_ros" CACHE PATH
+     "Directory containing the real learner trace_task.hpp")
+ if(NOT EXISTS "${TRACE_TASK_SOURCE_DIR}/trace_task.hpp")
+   message(FATAL_ERROR "Set TRACE_TASK_SOURCE_DIR to the directory containing trace_task.hpp")
+--- stages/05_enterprise_project/src/warehouse_mission_manager/CMakeLists.txt
++++ src/warehouse_mission_manager/CMakeLists.txt
+@@ -31,11 +31,36 @@
+ target_link_libraries(transport_server
+   "${cpp_typesupport_target}"
+   behavior_tree_ros::move_robot
++  behavior_tree_ros::inspection_nodes
+   BT::behaviortree_cpp_v3
+   ament_index_cpp::ament_index_cpp)
+ install(DIRECTORY trees/ DESTINATION share/${PROJECT_NAME}/trees OPTIONAL)
++install(DIRECTORY launch config DESTINATION share/${PROJECT_NAME})
+ 
+ install(TARGETS mission_manager transport_server
+   DESTINATION lib/${PROJECT_NAME})
+ ament_export_dependencies(rosidl_default_runtime)
++if(BUILD_TESTING)
++  find_package(Python3 REQUIRED COMPONENTS Interpreter)
++  enable_testing()
++  add_executable(test_task_types tests/test_task_types.cpp)
++  target_compile_features(test_task_types PRIVATE cxx_std_17)
++  target_include_directories(test_task_types PRIVATE include)
++  add_test(NAME unified_task_types COMMAND test_task_types)
++  foreach(case
++      user_station_mapping_route_and_paths
++      duplicate_yaml_keys_rejected
++      invalid_station_names_and_empty_mapping_rejected
++      non_numeric_non_finite_and_malformed_points_rejected
++      route_validation_and_repeated_visits
++      old_custom_config_remains_usable
++      scene_receives_the_same_station_coordinates
++      marker_labels_and_positions_follow_parameters)
++    add_test(NAME project_config_${case}
++      COMMAND ${Python3_EXECUTABLE}
++        ${CMAKE_CURRENT_SOURCE_DIR}/tests/test_project_config.py
++        ProjectConfigTests.test_${case})
++    set_tests_properties(project_config_${case} PROPERTIES TIMEOUT 10)
++  endforeach()
++endif()
+ ament_package()
+--- stages/05_enterprise_project/src/warehouse_mission_manager/action/Transport.action
++++ src/warehouse_mission_manager/action/Transport.action
+@@ -1,6 +1,8 @@
+ string task_id
+ string pickup_station
+ string dropoff_station
++# Empty means transport, preserving existing course clients.
++string task_type
+ ---
+ string task_id
+ string state
+--- stages/05_enterprise_project/src/warehouse_mission_manager/include/warehouse_mission_manager/task_manager.hpp
++++ src/warehouse_mission_manager/include/warehouse_mission_manager/task_manager.hpp
+@@ -3,6 +3,8 @@
+ #include <algorithm>
+ #include <cstddef>
+ #include <deque>
++#include <utility>
++#include "warehouse_mission_manager/station_catalog.hpp"
+ #include <filesystem>
+ #include <fstream>
+ #include <iomanip>
+@@ -22,6 +24,7 @@
+     string id;       // 任务号，例如 T001。
+     string pickup;   // 取货站，例如 A。
+     string dropoff;  // 交货站，例如 B。
++    string type = "transport";  // transport / inspection；巡检使用项目配置的路线。
+ };
+ 
+ // 整张订单的状态。行为树内部还会有自己的节点状态。
+@@ -64,8 +67,9 @@
+     // 给出账本路径，就先读旧记录；路径留空，就只在内存里管理订单。
+     explicit TaskManager(
+         size_t max_waiting = 5,
+-        const string& history_file = "")
+-        : max_waiting_tasks_(max_waiting)
++        const string& history_file = "",
++        std::set<string> station_names = {"A", "B"})
++        : station_names_(std::move(station_names)), max_waiting_tasks_(max_waiting)
+     {
+         if (history_file.empty()) {
+             return;
+@@ -126,16 +130,15 @@
+         auto old = records_.find(task.id);
+         if (old != records_.end()) {
+             const TransportTask& original = old->second.task;
+-            if (original.pickup != task.pickup || original.dropoff != task.dropoff) {
++            if (original.pickup != task.pickup || original.dropoff != task.dropoff || original.type != task.type) {
+                 return {"ID_CONFLICT", task.id};
+             }
+             return {"EXISTING", task.id + " " + stateName(old->second.state)};
+         }
+ 
+-        // 本课程允许在 A、B 两站之间搬运。
+-        if (!knownStation(task.pickup) || !knownStation(task.dropoff) ||
+-            task.pickup == task.dropoff) {
+-            return {"INVALID_TASK", "stations must be different and belong to A/B"};
++        // 搬运校验取送站；巡检使用配置路线，订单不填取送站。
++        if (!validTask(task) || !stationsAvailable(task)) {
++            return {"INVALID_TASK", "transport needs two distinct configured stations; inspection needs empty stations"};
+         }
+ 
+         // 车辆忙或待核对时，新订单只能占用等待队列的位置。
+@@ -329,9 +332,10 @@
+         string message;
+     };
+ 
+-    static bool knownStation(const string& station)
+-    {
+-        return station == "A" || station == "B";
++    bool stationsAvailable(const TransportTask& task) const
++    {
++        return task.type == "inspection" ||
++               (station_names_.count(task.pickup) && station_names_.count(task.dropoff));
+     }
+ 
+     // 只有车辆可用且队列有人等待时，才取出下一单。
+@@ -367,12 +371,20 @@
+ 
+     // 每次写入一张完整订单。
+     // quoted 会处理字符串里的空格、引号和反斜杠，供 load 正确读取。
++    static bool validTask(const TransportTask& task)
++    {
++        if (task.type == "inspection") return task.pickup.empty() && task.dropoff.empty();
++        return task.type == "transport" && validStationName(task.pickup) &&
++               validStationName(task.dropoff) && task.pickup != task.dropoff;
++    }
++
+     void writeRecord(std::ofstream& output, const string& id) const
+     {
+         const Record& order = records_.at(id);
+         output << std::quoted(id) << ' '
+                << std::quoted(order.task.pickup) << ' '
+                << std::quoted(order.task.dropoff) << ' '
++               << std::quoted(order.task.type) << ' '
+                << std::quoted(stateName(order.state)) << ' '
+                << std::quoted(order.message) << '\n';
+     }
+@@ -392,7 +404,7 @@
+             output.exceptions(std::ios::failbit | std::ios::badbit);
+ 
+             // 文件头依次保存格式标记、版本、订单数、车辆核对标志。
+-            output << "BT_TASKS 1 " << records_.size() << ' '
++            output << "BT_TASKS 2 " << records_.size() << ' '
+                    << robot_needs_check_ << '\n';
+ 
+             if (!active_task_id_.empty()) {
+@@ -452,7 +464,7 @@
+         if (!(input >> format_name >> version >> order_count >> saved_robot_check)) {
+             throw std::runtime_error(error);
+         }
+-        if (format_name != "BT_TASKS" || version != 1) {
++        if (format_name != "BT_TASKS" || (version != 1 && version != 2)) {
+             throw std::runtime_error(error);
+         }
+         if (saved_robot_check != 0 && saved_robot_check != 1) {
+@@ -467,19 +479,30 @@
+             // 每张单依次读取任务号、取货站、交货站、状态、结果说明。
+             if (!(input >> std::quoted(order.task.id)
+                         >> std::quoted(order.task.pickup)
+-                        >> std::quoted(order.task.dropoff)
+-                        >> std::quoted(saved_state)
+-                        >> std::quoted(order.message))) {
++                        >> std::quoted(order.task.dropoff))) {
++                throw std::runtime_error(error);
++            }
++            // 旧版账本没有任务类型，按原搬运任务读取。
++            if (version == 2 && !(input >> std::quoted(order.task.type))) {
++                throw std::runtime_error(error);
++            }
++            if (!(input >> std::quoted(saved_state) >> std::quoted(order.message))) {
+                 throw std::runtime_error(error);
+             }
+ 
+             // 文件损坏时报告错误，避免用不完整的记录启动任务。
+             if (order.task.id.find_first_not_of(" \t\r\n") == string::npos ||
+-                !knownStation(order.task.pickup) || !knownStation(order.task.dropoff) ||
+-                order.task.pickup == order.task.dropoff) {
++                !validTask(order.task)) {
+                 throw std::runtime_error(error);
+             }
+             order.state = parseState(saved_state, error);
++
++            // Retain historic results across station edits. A queued delivery
++            // that lost a station cannot be dispatched after recovery.
++            if (order.state == TaskState::QUEUED && !stationsAvailable(order.task)) {
++                order.state = TaskState::FAILED;
++                order.message = "STATION_REMOVED: " + order.task.pickup + " -> " + order.task.dropoff;
++            }
+ 
+             // 退出前还没完成的动作，需要人工核对车辆和货物。
+             if (order.state == TaskState::RUNNING || order.state == TaskState::CANCELING) {
+@@ -518,6 +541,7 @@
+     }
+ 
+     // 总表保留所有接过的订单，包括已结束的订单，用来识别重复提交。
++    std::set<string> station_names_;
+     unordered_map<string, Record> records_;
+ 
+     // 等待队列只保存任务号，队首先执行。
+--- stages/05_enterprise_project/src/warehouse_mission_manager/include/warehouse_mission_manager/transport_executor.hpp
++++ src/warehouse_mission_manager/include/warehouse_mission_manager/transport_executor.hpp
+@@ -19,10 +19,13 @@
+ class TransportExecutor
+ {
+ public:
+-    explicit TransportExecutor(rclcpp::Node::SharedPtr node):node_(node), battery_(node)
++    TransportExecutor(rclcpp::Node::SharedPtr node, const StationCatalog& catalog)
++        : node_(node), catalog_(catalog), battery_(node)
+     {
+         node_->declare_parameter<string>("navigation_action","/navigate_to_pose");
+         node_->declare_parameter<int>("navigation_timeout", 60);
++        board_->set("home_x", catalog_.home.x);
++        board_->set("home_y", catalog_.home.y);
+         BT::BehaviorTreeFactory factory;
+         factory.registerBuilder<BatteryLeg>("BatteryLeg",
+             [this](const std::string& name, const BT::NodeConfiguration& config) {
+@@ -207,18 +210,13 @@
+ private:
+     void writeStation(const std::string& role, const std::string& station)
+     {
+-        if (station == "A") {
+-            board_->set(role + "_x", 1.5);
+-            board_->set(role + "_y", -0.55);
+-        } else if (station == "B") {
+-            board_->set(role + "_x", -1.0);
+-            board_->set(role + "_y", -0.5);
+-        } else {
+-            throw std::invalid_argument("Unknown station: " + station);
+-        }
++        const auto& point = catalog_.stations.at(station);
++        board_->set(role + "_x", point.x);
++        board_->set(role + "_y", point.y);
+     }
+ 
+     rclcpp::Node::SharedPtr node_;
++    const StationCatalog& catalog_;
+     SimBattery battery_;
+     BT::Blackboard::Ptr board_ = BT::Blackboard::create();
+     std::vector<MoveRobot*> moves_;
+--- stages/05_enterprise_project/src/warehouse_mission_manager/package.xml
++++ src/warehouse_mission_manager/package.xml
+@@ -8,6 +8,10 @@
+   <buildtool_depend>ament_cmake</buildtool_depend>
+   <build_depend>rosidl_default_generators</build_depend>
+   <exec_depend>rosidl_default_runtime</exec_depend>
++  <exec_depend>launch</exec_depend>
++  <exec_depend>launch_ros</exec_depend>
++  <exec_depend>ament_index_python</exec_depend>
++  <exec_depend>python3-yaml</exec_depend>
+   <depend>rclcpp</depend>
+   <depend>std_msgs</depend>
+   <depend>std_srvs</depend>
+@@ -17,6 +21,10 @@
+   <depend>behavior_tree_ros</depend>
+   <depend>behaviortree_cpp_v3</depend>
+   <depend>ament_index_cpp</depend>
++  <test_depend>python3</test_depend>
++  <test_depend>rclpy</test_depend>
++  <test_depend>builtin_interfaces</test_depend>
++  <test_depend>visualization_msgs</test_depend>
+   <member_of_group>rosidl_interface_packages</member_of_group>
+   <export><build_type>ament_cmake</build_type></export>
+ </package>
+--- stages/05_enterprise_project/src/warehouse_mission_manager/src/transport_server.cpp
++++ src/warehouse_mission_manager/src/transport_server.cpp
+@@ -1,4 +1,6 @@
+ #include <chrono>
++#include <cmath>
++#include <stdexcept>
+ #include <memory>
+ #include <string>
+ #include <vector>
+@@ -9,7 +11,7 @@
+ #include "rclcpp_action/rclcpp_action.hpp"
+ #include "warehouse_mission_manager/action/transport.hpp"
+ #include "warehouse_mission_manager/srv/set_transport_paused.hpp"
+-#include "warehouse_mission_manager/transport_executor.hpp"
++#include "warehouse_mission_manager/mission_executor.hpp"
+ 
+ using namespace std::chrono_literals;
+ using Transport = warehouse_mission_manager::action::Transport;
+@@ -18,21 +20,53 @@
+ using SetPaused = warehouse_mission_manager::srv::SetTransportPaused;
+ using Trigger = std_srvs::srv::Trigger;
+ 
++static StationCatalog readStations(rclcpp::Node& node)
++{
++    // Direct ROS runs from the course used A/B coordinate parameters.
++    const auto names = node.declare_parameter<std::vector<std::string>>("station_names", {"A", "B"});
++    const double ax = node.declare_parameter<double>("station_a_x", 1.5);
++    const double ay = node.declare_parameter<double>("station_a_y", -0.55);
++    const double bx = node.declare_parameter<double>("station_b_x", -1.0);
++    const double by = node.declare_parameter<double>("station_b_y", -0.5);
++    const auto xs = node.declare_parameter<std::vector<double>>("station_x", {ax, bx});
++    const auto ys = node.declare_parameter<std::vector<double>>("station_y", {ay, by});
++    StationCatalog catalog;
++    if (names.empty() || names.size() != xs.size() || names.size() != ys.size())
++        throw std::invalid_argument("station_names, station_x and station_y must have equal nonzero lengths");
++    for (size_t i = 0; i < names.size(); ++i) {
++        if (!validStationName(names[i]) || !std::isfinite(xs[i]) || !std::isfinite(ys[i]) ||
++            !catalog.stations.emplace(names[i], StationPoint{xs[i], ys[i]}).second)
++            throw std::invalid_argument("Invalid or duplicate station: " + names[i]);
++    }
++    catalog.route = node.declare_parameter<std::vector<std::string>>("inspection_route", {"A", "B"});
++    if (catalog.route.empty()) throw std::invalid_argument("Empty inspection route");
++    for (const auto& name : catalog.route)
++        if (!catalog.stations.count(name)) throw std::invalid_argument("Unknown inspection station: " + name);
++    catalog.home = {node.declare_parameter<double>("home_x", -2.0),
++                    node.declare_parameter<double>("home_y", -0.5)};
++    if (!std::isfinite(catalog.home.x) || !std::isfinite(catalog.home.y))
++        throw std::invalid_argument("Invalid HOME coordinates");
++    return catalog;
++}
++
+ class TransportServer : public rclcpp::Node
+ {
+ public:
+-    TransportServer() : Node("transport_server"),manager_(5, declare_parameter<std::string>("history_file", ""))
++    TransportServer() : Node("transport_server"), catalog_(readStations(*this)),
++        manager_(5, declare_parameter<std::string>("history_file", ""), catalog_.names())
+     {
+         // 创建 manager_ 时，已经把 history_file 参数传给它。
+         // manager_ 会读取账本，并标记上次没完成的订单。
+         connectAction();
+         timer_ = create_wall_timer(500ms, [this]() { onTimer(); });
+-        RCLCPP_INFO(get_logger(), "Ready: /transport_task, Nav2 transport tree");
++        RCLCPP_INFO(get_logger(), "Ready: /transport_task, one queue for transport and inspection");
+          if (manager_.needsRobotCheck()) 
+             RCLCPP_WARN(get_logger(),"RECOVERY_REQUIRED: check old navigation, cargo and charger before /confirm_robot_checked");
+     }
+ 
+-    void attach(TransportExecutor& executor)
++    const StationCatalog& stations() const { return catalog_; }
++
++    void attach(MissionExecutor& executor)
+     {
+         executor_ = &executor;
+         // 这个服务在人工核对完成后，解除管理器和执行器里的等待标志。
+@@ -98,6 +132,7 @@
+         task.id = order.task_id;
+         task.pickup = order.pickup_station;
+         task.dropoff = order.dropoff_station;
++        task.type = order.task_type.empty() ? "transport" : order.task_type;
+ 
+         const Reply reply = manager_.submit(task);
+         RCLCPP_INFO(
+@@ -154,8 +189,7 @@
+ 
+     std::string executionDetail() const
+     {
+-        return executor_->step() +
+-            (executor_->delivered() ? " delivered=true" : " delivered=false");
++        return executor_->detail();
+     }
+ 
+     void finishCancellation(const std::string& id)
+@@ -316,6 +350,7 @@
+             this, "/transport_task", request, cancel, accepted);
+     }
+ 
++    const StationCatalog catalog_;
+     TaskManager manager_;
+     std::vector<ClientHandle> clients_;
+     std::string working_on_;
+@@ -323,7 +358,7 @@
+     std::chrono::steady_clock::time_point cancel_started_;
+     bool stop_warning_ = false;
+ 
+-    TransportExecutor* executor_ = nullptr;
++    MissionExecutor* executor_ = nullptr;
+     rclcpp_action::Server<Transport>::SharedPtr server_;
+     rclcpp::TimerBase::SharedPtr timer_;
+     rclcpp::Service<SetPaused>::SharedPtr pause_service_;
+@@ -337,7 +372,7 @@
+ 
+     try {
+         auto node = std::make_shared<TransportServer>();
+-        TransportExecutor executor(node);
++        MissionExecutor executor(node, node->stations());
+         node->attach(executor);
+ 
+         rclcpp::spin(node);
+--- stages/05_enterprise_project/src/warehouse_mission_manager/trees/transport_tree.xml
++++ src/warehouse_mission_manager/trees/transport_tree.xml
+@@ -1,11 +1,11 @@
+ <root main_tree_to_execute="Transport">
+     <BehaviorTree ID="Transport">
+         <Sequence>
+-            <SubTreePlus ID="ProtectedLeg" name="GoToPickup" is_home="false" x="{pickup_x}" y="{pickup_y}"/>
++            <SubTreePlus ID="ProtectedLeg" name="GoToPickup" home_x="{home_x}" home_y="{home_y}" is_home="false" x="{pickup_x}" y="{pickup_y}"/>
+             <SimLoad/>
+-            <SubTreePlus ID="ProtectedLeg" name="GoToDropoff" is_home="false" x="{dropoff_x}" y="{dropoff_y}"/>
++            <SubTreePlus ID="ProtectedLeg" name="GoToDropoff" home_x="{home_x}" home_y="{home_y}" is_home="false" x="{dropoff_x}" y="{dropoff_y}"/>
+             <SimUnload/>
+-            <SubTreePlus ID="ProtectedLeg" name="ReturnHome" is_home="true" x="-2.0" y="-0.5"/>
++            <SubTreePlus ID="ProtectedLeg" name="ReturnHome" home_x="{home_x}" home_y="{home_y}" is_home="true" x="{home_x}" y="{home_y}"/>
+             <ReportDone/>        
+         </Sequence>
+     </BehaviorTree>
+@@ -13,7 +13,7 @@
+     <BehaviorTree ID="ProtectedLeg">
+         <BatteryLeg is_home="{is_home}">
+             <SubTreePlus ID="NavigateLeg" x="{x}" y="{y}"/>
+-            <SubTreePlus ID="NavigateLeg" x="-2.0" y="-0.5"/>
++            <SubTreePlus ID="NavigateLeg" x="{home_x}" y="{home_y}"/>
+         </BatteryLeg>
+     </BehaviorTree>
+ 

@@ -1,0 +1,1854 @@
+项目：/tmp/behavior_tree_migration
+配置：/tmp/bt_migration_gazebo.yaml
+日志：/tmp/behavior_tree_migration/logs/20261127-230011-77260
+ROS_DOMAIN_ID=113
+Starting >>> behavior_tree_ros
+Consolidate compiler generated dependencies of target executor_lab
+Consolidate compiler generated dependencies of target move_robot
+Consolidate compiler generated dependencies of target test_take_photo
+[ 33%] Built target move_robot
+[ 33%] Built target executor_lab
+[ 58%] Built target test_take_photo
+Consolidate compiler generated dependencies of target ros_tree
+[100%] Built target ros_tree
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/include/behavior_tree_ros/move_robot.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/environment/library_path.sh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/environment/library_path.dsv
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/ros_tree
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/executor_lab
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/main_tree.xml
+-- Symlinking: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/launch/__pycache__/project.launch.cpython-310.pyc
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/launch/inspection_system.launch.py
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/launch/nav2_lesson.launch.py
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/launch/project.launch.py
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/launch/warehouse_scene.launch.py
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/config/fastdds_scene.xml
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/config/inspection.yaml
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/config/nav2_lesson.yaml
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/config/nav2_scene.rviz
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/config/project.yaml
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/scene_state.py
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/ament_index/resource_index/package_run_dependencies/behavior_tree_ros
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/ament_index/resource_index/parent_prefix_path/behavior_tree_ros
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/environment/path.sh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/environment/path.dsv
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/local_setup.bash
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/local_setup.sh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/local_setup.zsh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/local_setup.dsv
+-- Symlinking: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/package.dsv
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/ament_index/resource_index/packages/behavior_tree_ros
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/cmake/behavior_tree_rosConfig.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/cmake/behavior_tree_rosConfig-version.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/package.xml
+-- Up-to-date: /tmp/behavior_tree_migration/install/behavior_tree_ros/lib/libmove_robot.so
+-- Up-to-date: /tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/mock_station
+-- Up-to-date: /tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/mock_navigation
+-- Up-to-date: /tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/bt_scene_observer
+-- Up-to-date: /tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/scene_control
+-- Up-to-date: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/cmake/export_move_robotExport.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/behavior_tree_ros/share/behavior_tree_ros/cmake/export_move_robotExport-noconfig.cmake
+Finished <<< behavior_tree_ros [0.17s]
+Starting >>> warehouse_mission_manager
+Consolidate compiler generated dependencies of target mission_manager
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_generator_c
+[  4%] Built target warehouse_mission_manager__rs
+[  4%] Built target warehouse_mission_manager__cpp
+[  9%] Built target mission_manager
+[ 18%] Built target warehouse_mission_manager__rosidl_generator_c
+[ 18%] Built target ament_cmake_python_symlink_warehouse_mission_manager
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_typesupport_cpp
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_typesupport_introspection_cpp
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_typesupport_fastrtps_cpp
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_typesupport_c
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_typesupport_introspection_c
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_typesupport_fastrtps_c
+[ 34%] Built target warehouse_mission_manager__rosidl_typesupport_introspection_cpp
+[ 38%] Built target warehouse_mission_manager__rosidl_typesupport_cpp
+[ 45%] Built target warehouse_mission_manager__rosidl_typesupport_fastrtps_cpp
+[ 54%] Built target warehouse_mission_manager__rosidl_typesupport_c
+[ 63%] Built target warehouse_mission_manager__rosidl_typesupport_introspection_c
+[ 72%] Built target warehouse_mission_manager__rosidl_typesupport_fastrtps_c
+Consolidate compiler generated dependencies of target transport_server
+[ 72%] Built target warehouse_mission_manager
+[ 77%] Built target transport_server
+[ 79%] Built target warehouse_mission_manager__py
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_generator_py
+[ 86%] Built target warehouse_mission_manager__rosidl_generator_py
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_typesupport_c__pyext
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_typesupport_introspection_c__pyext
+Consolidate compiler generated dependencies of target warehouse_mission_manager__rosidl_typesupport_fastrtps_c__pyext
+[100%] Built target warehouse_mission_manager__rosidl_typesupport_fastrtps_c__pyext
+[100%] Built target warehouse_mission_manager__rosidl_typesupport_introspection_c__pyext
+[100%] Built target warehouse_mission_manager__rosidl_typesupport_c__pyext
+running egg_info
+writing warehouse_mission_manager.egg-info/PKG-INFO
+writing dependency_links to warehouse_mission_manager.egg-info/dependency_links.txt
+writing top-level names to warehouse_mission_manager.egg-info/top_level.txt
+reading manifest file 'warehouse_mission_manager.egg-info/SOURCES.txt'
+writing manifest file 'warehouse_mission_manager.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_warehouse_mission_manager_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/ament_index/resource_index/rosidl_interfaces/warehouse_mission_manager
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__functions.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__struct.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__type_support.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/transport.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/msg/rosidl_generator_c__visibility_control.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__functions.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__struct.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__type_support.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/set_transport_paused.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/environment/library_path.sh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/environment/library_path.dsv
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__builder.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__struct.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__traits.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__type_support.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/transport.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__builder.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__struct.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__traits.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__type_support.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/set_transport_paused.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__rosidl_typesupport_introspection_c.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__rosidl_typesupport_introspection_c.h
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/action/detail/transport__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/include/warehouse_mission_manager/warehouse_mission_manager/srv/detail/set_transport_paused__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/environment/pythonpath.sh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/environment/pythonpath.dsv
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager-0.0.1-py3.10.egg-info/PKG-INFO
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager-0.0.1-py3.10.egg-info/SOURCES.txt
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager-0.0.1-py3.10.egg-info/dependency_links.txt
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager-0.0.1-py3.10.egg-info/top_level.txt
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/__init__.py
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/_warehouse_mission_manager_s.ep.rosidl_typesupport_c.c
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/_warehouse_mission_manager_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/_warehouse_mission_manager_s.ep.rosidl_typesupport_introspection_c.c
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/action/__init__.py
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/action/_transport.py
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/action/_transport_s.c
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/libwarehouse_mission_manager__rosidl_generator_py.so
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/srv/__init__.py
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/srv/_set_transport_paused.py
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/srv/_set_transport_paused_s.c
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/warehouse_mission_manager_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/warehouse_mission_manager_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/warehouse_mission_manager_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/warehouse_mission_manager_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/warehouse_mission_manager_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/warehouse_mission_manager_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/ament_index/resource_index/rust_packages/warehouse_mission_manager
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/rust/Cargo.toml
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/rust/build.rs
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/rust/src/action.rs
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/rust/src/action/rmw.rs
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/rust/src/lib.rs
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/rust/src/srv.rs
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/rust/src/srv/rmw.rs
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/action/Transport.idl
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/srv/SetTransportPaused.idl
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/action/Transport.action
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/srv/SetTransportPaused.srv
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/srv/SetTransportPaused_Request.msg
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/srv/SetTransportPaused_Response.msg
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/trees/transport_tree.xml
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/lib/warehouse_mission_manager/mission_manager
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/lib/warehouse_mission_manager/transport_server
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/ament_index/resource_index/package_run_dependencies/warehouse_mission_manager
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/ament_index/resource_index/parent_prefix_path/warehouse_mission_manager
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/environment/path.sh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/environment/path.dsv
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/local_setup.bash
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/local_setup.sh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/local_setup.zsh
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/local_setup.dsv
+-- Symlinking: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/package.dsv
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/ament_index/resource_index/packages/warehouse_mission_manager
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/rosidl_cmake-extras.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/warehouse_mission_managerConfig.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/warehouse_mission_managerConfig-version.cmake
+-- Up-to-date symlink: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/package.xml
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/lib/libwarehouse_mission_manager__rosidl_generator_c.so
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/lib/libwarehouse_mission_manager__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/lib/libwarehouse_mission_manager__rosidl_typesupport_fastrtps_cpp.so
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/lib/libwarehouse_mission_manager__rosidl_typesupport_introspection_c.so
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/lib/libwarehouse_mission_manager__rosidl_typesupport_c.so
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/lib/libwarehouse_mission_manager__rosidl_typesupport_introspection_cpp.so
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/lib/libwarehouse_mission_manager__rosidl_typesupport_cpp.so
+Listing '/tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager'...
+Listing '/tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/action'...
+Listing '/tmp/behavior_tree_migration/install/warehouse_mission_manager/local/lib/python3.10/dist-packages/warehouse_mission_manager/srv'...
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/lib/libwarehouse_mission_manager__rosidl_generator_py.so
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/export_warehouse_mission_manager__rosidl_generator_cExport.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/export_warehouse_mission_manager__rosidl_generator_cExport-noconfig.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/export_warehouse_mission_manager__rosidl_typesupport_fastrtps_cExport.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/export_warehouse_mission_manager__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/export_warehouse_mission_manager__rosidl_generator_cppExport.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/export_warehouse_mission_manager__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/export_warehouse_mission_manager__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/warehouse_mission_manager__rosidl_typesupport_introspection_cExport.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/warehouse_mission_manager__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/warehouse_mission_manager__rosidl_typesupport_cExport.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/warehouse_mission_manager__rosidl_typesupport_cExport-noconfig.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/warehouse_mission_manager__rosidl_typesupport_introspection_cppExport.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/warehouse_mission_manager__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/warehouse_mission_manager__rosidl_typesupport_cppExport.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/warehouse_mission_manager__rosidl_typesupport_cppExport-noconfig.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/export_warehouse_mission_manager__rosidl_generator_pyExport.cmake
+-- Up-to-date: /tmp/behavior_tree_migration/install/warehouse_mission_manager/share/warehouse_mission_manager/cmake/export_warehouse_mission_manager__rosidl_generator_pyExport-noconfig.cmake
+Finished <<< warehouse_mission_manager [0.39s]
+
+Summary: 2 packages finished [0.80s]
+[INFO] [launch]: All log files can be found below /tmp/behavior_tree_migration/logs/20261127-230011-77260/ros/2026-11-27-23-00-12-409836-tubroyuan-Lenovo-Legion-R9000P2021H-77260
+[INFO] [launch]: Default logging verbosity is set to INFO
+Project mode=inspection, config=/tmp/bt_migration_gazebo.yaml, ROS_DOMAIN_ID=113
+[INFO] [gzserver-1]: process started with pid [77495]
+[INFO] [spawn_entity.py-2]: process started with pid [77497]
+[INFO] [robot_state_publisher-3]: process started with pid [77499]
+[INFO] [map_server-4]: process started with pid [77501]
+[INFO] [amcl-5]: process started with pid [77503]
+[INFO] [lifecycle_manager-6]: process started with pid [77505]
+[INFO] [controller_server-7]: process started with pid [77507]
+[INFO] [smoother_server-8]: process started with pid [77509]
+[INFO] [planner_server-9]: process started with pid [77511]
+[INFO] [behavior_server-10]: process started with pid [77513]
+[INFO] [bt_navigator-11]: process started with pid [77515]
+[INFO] [waypoint_follower-12]: process started with pid [77517]
+[INFO] [velocity_smoother-13]: process started with pid [77519]
+[INFO] [lifecycle_manager-14]: process started with pid [77521]
+[INFO] [mock_station-15]: process started with pid [77523]
+[INFO] [bt_scene_observer-16]: process started with pid [77525]
+[INFO] [ros_tree-17]: process started with pid [77529]
+[waypoint_follower-12] [INFO] [1795791612.795828780] [waypoint_follower]: 
+[waypoint_follower-12] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-12] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-12] [INFO] [1795791612.796379757] [waypoint_follower]: Creating
+[robot_state_publisher-3] [INFO] [1795791612.813113497] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-3] [INFO] [1795791612.813230411] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-3] [INFO] [1795791612.813248989] [robot_state_publisher]: got segment base_scan
+[robot_state_publisher-3] [INFO] [1795791612.813264843] [robot_state_publisher]: got segment camera_depth_frame
+[robot_state_publisher-3] [INFO] [1795791612.813277204] [robot_state_publisher]: got segment camera_depth_optical_frame
+[robot_state_publisher-3] [INFO] [1795791612.813291452] [robot_state_publisher]: got segment camera_link
+[robot_state_publisher-3] [INFO] [1795791612.813306258] [robot_state_publisher]: got segment camera_rgb_frame
+[robot_state_publisher-3] [INFO] [1795791612.813318620] [robot_state_publisher]: got segment camera_rgb_optical_frame
+[robot_state_publisher-3] [INFO] [1795791612.813331122] [robot_state_publisher]: got segment caster_back_left_link
+[robot_state_publisher-3] [INFO] [1795791612.813345369] [robot_state_publisher]: got segment caster_back_right_link
+[robot_state_publisher-3] [INFO] [1795791612.813358779] [robot_state_publisher]: got segment imu_link
+[robot_state_publisher-3] [INFO] [1795791612.813371560] [robot_state_publisher]: got segment wheel_left_link
+[robot_state_publisher-3] [INFO] [1795791612.813384411] [robot_state_publisher]: got segment wheel_right_link
+[lifecycle_manager-6] [INFO] [1795791612.820787018] [lifecycle_manager_localization]: Creating
+[controller_server-7] [INFO] [1795791612.826149494] [controller_server]: 
+[controller_server-7] 	controller_server lifecycle node launched. 
+[controller_server-7] 	Waiting on external lifecycle transitions to activate
+[controller_server-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-8] [INFO] [1795791612.830470778] [smoother_server]: 
+[smoother_server-8] 	smoother_server lifecycle node launched. 
+[smoother_server-8] 	Waiting on external lifecycle transitions to activate
+[smoother_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-6] [INFO] [1795791612.831130778] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[smoother_server-8] [INFO] [1795791612.832086275] [smoother_server]: Creating smoother server
+[controller_server-7] [INFO] [1795791612.835557522] [controller_server]: Creating controller server
+[planner_server-9] [INFO] [1795791612.837935405] [planner_server]: 
+[planner_server-9] 	planner_server lifecycle node launched. 
+[planner_server-9] 	Waiting on external lifecycle transitions to activate
+[planner_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-14] [INFO] [1795791612.843684941] [lifecycle_manager_navigation]: Creating
+[planner_server-9] [INFO] [1795791612.845160825] [planner_server]: Creating
+[amcl-5] [INFO] [1795791612.847016575] [amcl]: 
+[amcl-5] 	amcl lifecycle node launched. 
+[amcl-5] 	Waiting on external lifecycle transitions to activate
+[amcl-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-5] [INFO] [1795791612.847525438] [amcl]: Creating
+[velocity_smoother-13] [INFO] [1795791612.848163228] [velocity_smoother]: 
+[velocity_smoother-13] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-13] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-11] [INFO] [1795791612.848776015] [bt_navigator]: 
+[bt_navigator-11] 	bt_navigator lifecycle node launched. 
+[bt_navigator-11] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-11] [INFO] [1795791612.849358839] [bt_navigator]: Creating
+[lifecycle_manager-14] [INFO] [1795791612.849224954] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[map_server-4] [INFO] [1795791612.849571296] [map_server]: 
+[map_server-4] 	map_server lifecycle node launched. 
+[map_server-4] 	Waiting on external lifecycle transitions to activate
+[map_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-4] [INFO] [1795791612.849678991] [map_server]: Creating
+[lifecycle_manager-6] [INFO] [1795791612.852812626] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-6] [INFO] [1795791612.852861794] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[map_server-4] [INFO] [1795791612.856348895] [map_server]: Configuring
+[map_server-4] [INFO] [1795791612.856429072] [map_io]: Loading yaml file: /opt/ros/humble/share/nav2_bringup/maps/turtlebot3_world.yaml
+[map_server-4] [INFO] [1795791612.856714793] [map_io]: resolution: 0.05
+[map_server-4] [INFO] [1795791612.856729040] [map_io]: origin[0]: -10
+[map_server-4] [INFO] [1795791612.856737980] [map_io]: origin[1]: -10
+[map_server-4] [INFO] [1795791612.856746012] [map_io]: origin[2]: 0
+[map_server-4] [INFO] [1795791612.856756139] [map_io]: free_thresh: 0.196
+[map_server-4] [INFO] [1795791612.856764939] [map_io]: occupied_thresh: 0.65
+[map_server-4] [INFO] [1795791612.856774856] [map_io]: mode: trinary
+[map_server-4] [INFO] [1795791612.856784983] [map_io]: negate: 0
+[map_server-4] [INFO] [1795791612.858578784] [map_io]: Loading image_file: /opt/ros/humble/share/nav2_bringup/maps/turtlebot3_world.pgm
+[controller_server-7] [INFO] [1795791612.859295983] [local_costmap.local_costmap]: 
+[controller_server-7] 	local_costmap lifecycle node launched. 
+[controller_server-7] 	Waiting on external lifecycle transitions to activate
+[controller_server-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-7] [INFO] [1795791612.859826567] [local_costmap.local_costmap]: Creating Costmap
+[behavior_server-10] [INFO] [1795791612.864101965] [behavior_server]: 
+[behavior_server-10] 	behavior_server lifecycle node launched. 
+[behavior_server-10] 	Waiting on external lifecycle transitions to activate
+[behavior_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-4] [INFO] [1795791612.874123338] [map_io]: Read map /opt/ros/humble/share/nav2_bringup/maps/turtlebot3_world.pgm: 384 X 384 map @ 0.05 m/cell
+[lifecycle_manager-6] [INFO] [1795791612.879206380] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[amcl-5] [INFO] [1795791612.879976099] [amcl]: Configuring
+[amcl-5] [INFO] [1795791612.880074576] [amcl]: initTransforms
+[planner_server-9] [INFO] [1795791612.881520707] [global_costmap.global_costmap]: 
+[planner_server-9] 	global_costmap lifecycle node launched. 
+[planner_server-9] 	Waiting on external lifecycle transitions to activate
+[planner_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-9] [INFO] [1795791612.882017697] [global_costmap.global_costmap]: Creating Costmap
+[amcl-5] [INFO] [1795791612.895290526] [amcl]: initPubSub
+[amcl-5] [INFO] [1795791612.900246457] [amcl]: Subscribed to map topic.
+[lifecycle_manager-6] [INFO] [1795791612.905389493] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[map_server-4] [INFO] [1795791612.905604883] [map_server]: Activating
+[map_server-4] [INFO] [1795791612.906087136] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-5] [INFO] [1795791612.906477479] [amcl]: Received a 384 X 384 map @ 0.050 m/pix
+[ros_tree-17] [INFO] [1795791612.914113495] [behavior_tree_runner]: Waiting for /start_inspection
+[lifecycle_manager-6] [INFO] [1795791613.012050678] [lifecycle_manager_localization]: Server map_server connected with bond.
+[lifecycle_manager-6] [INFO] [1795791613.012107389] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[amcl-5] [INFO] [1795791613.012561357] [amcl]: Activating
+[amcl-5] [INFO] [1795791613.012608570] [amcl]: initialPoseReceived
+[amcl-5] [INFO] [1795791613.012682950] [amcl]: Setting pose (0.000000): -2.000 -0.500 0.000
+[amcl-5] [INFO] [1795791613.013235953] [amcl]: Creating bond (amcl) to lifecycle manager.
+[mock_station-15] [INFO] [1795791613.069386314] [mock_station]: Mock station ready: ready=True, delay_ms=800; publishing battery 80.0% at 5 Hz
+[lifecycle_manager-14] [INFO] [1795791613.087985232] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-14] [INFO] [1795791613.088035797] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-7] [INFO] [1795791613.088285619] [controller_server]: Configuring controller interface
+[controller_server-7] [INFO] [1795791613.088558698] [controller_server]: getting goal checker plugins..
+[controller_server-7] [INFO] [1795791613.088729180] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-7] [INFO] [1795791613.088777301] [local_costmap.local_costmap]: Configuring
+[controller_server-7] [INFO] [1795791613.094231479] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[controller_server-7] [INFO] [1795791613.097641335] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-7] [INFO] [1795791613.104447568] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[controller_server-7] [INFO] [1795791613.104491918] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-7] [INFO] [1795791613.105639408] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-7] [INFO] [1795791613.114125183] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-7] [INFO] [1795791613.114921582] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-7] [INFO] [1795791613.115336648] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-7] [INFO] [1795791613.117059211] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-7] [INFO] [1795791613.118208867] [controller_server]: Setting transform_tolerance to 0.200000
+[controller_server-7] [INFO] [1795791613.128095865] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[lifecycle_manager-6] [INFO] [1795791613.128272563] [lifecycle_manager_localization]: Server amcl connected with bond.
+[lifecycle_manager-6] [INFO] [1795791613.128323966] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-6] [INFO] [1795791613.128346385] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-7] [INFO] [1795791613.128559541] [controller_server]: Critic plugin initialized
+[controller_server-7] [INFO] [1795791613.128671426] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[controller_server-7] [INFO] [1795791613.129083210] [controller_server]: Critic plugin initialized
+[controller_server-7] [INFO] [1795791613.129196632] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-7] [INFO] [1795791613.129357616] [controller_server]: Critic plugin initialized
+[controller_server-7] [INFO] [1795791613.129477603] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[controller_server-7] [INFO] [1795791613.129867317] [controller_server]: Critic plugin initialized
+[controller_server-7] [INFO] [1795791613.129993520] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-7] [INFO] [1795791613.130302497] [controller_server]: Critic plugin initialized
+[controller_server-7] [INFO] [1795791613.130427862] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-7] [INFO] [1795791613.130632776] [controller_server]: Critic plugin initialized
+[controller_server-7] [INFO] [1795791613.131024516] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-7] [INFO] [1795791613.131291099] [controller_server]: Critic plugin initialized
+[controller_server-7] [INFO] [1795791613.131317220] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-14] [INFO] [1795791613.146715177] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-8] [INFO] [1795791613.147157202] [smoother_server]: Configuring smoother server
+[smoother_server-8] [INFO] [1795791613.175040528] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-8] [INFO] [1795791613.181903333] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-14] [INFO] [1795791613.207632967] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-9] [INFO] [1795791613.207931678] [planner_server]: Configuring
+[planner_server-9] [INFO] [1795791613.207986573] [global_costmap.global_costmap]: Configuring
+[planner_server-9] [INFO] [1795791613.218596008] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-9] [INFO] [1795791613.224360211] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[spawn_entity.py-2] [INFO] [1795791613.231890209] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-2] [INFO] [1795791613.232438811] [spawn_entity]: Loading entity XML from file /opt/ros/humble/share/nav2_bringup/worlds/waffle.model
+[planner_server-9] [INFO] [1795791613.233510734] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-9] [INFO] [1795791613.233579946] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[spawn_entity.py-2] [INFO] [1795791613.234662625] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-2] [INFO] [1795791613.235154795] [spawn_entity]: Waiting for service /spawn_entity
+[planner_server-9] [INFO] [1795791613.235954407] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-9] [INFO] [1795791613.243478049] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-9] [INFO] [1795791613.243641408] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-9] [INFO] [1795791613.245015603] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-9] [INFO] [1795791613.257433227] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 384 X 384 at 0.050000 m/pix
+[planner_server-9] [INFO] [1795791613.257988534] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-9] [INFO] [1795791613.258051112] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1795791613.258668718] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-14] [INFO] [1795791613.271378906] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-10] [INFO] [1795791613.271786709] [behavior_server]: Configuring
+[behavior_server-10] [INFO] [1795791613.282390697] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-10] [INFO] [1795791613.283208956] [behavior_server]: Configuring spin
+[behavior_server-10] [INFO] [1795791613.292635840] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[behavior_server-10] [INFO] [1795791613.293605306] [behavior_server]: Configuring backup
+[behavior_server-10] [INFO] [1795791613.299252245] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[behavior_server-10] [INFO] [1795791613.299906448] [behavior_server]: Configuring drive_on_heading
+[behavior_server-10] [INFO] [1795791613.304911826] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[behavior_server-10] [INFO] [1795791613.306398605] [behavior_server]: Configuring assisted_teleop
+[behavior_server-10] [INFO] [1795791613.312987912] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-10] [INFO] [1795791613.313634432] [behavior_server]: Configuring wait
+[lifecycle_manager-14] [INFO] [1795791613.318794299] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-11] [INFO] [1795791613.319023099] [bt_navigator]: Configuring
+[lifecycle_manager-14] [INFO] [1795791613.383909056] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-12] [INFO] [1795791613.384156852] [waypoint_follower]: Configuring
+[waypoint_follower-12] [INFO] [1795791613.394959398] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-14] [INFO] [1795791613.395733379] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-13] [INFO] [1795791613.396015816] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-14] [INFO] [1795791613.400141545] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-7] [INFO] [1795791613.400352884] [controller_server]: Activating
+[controller_server-7] [INFO] [1795791613.400423424] [local_costmap.local_costmap]: Activating
+[controller_server-7] [INFO] [1795791613.400463094] [local_costmap.local_costmap]: Checking transform
+[controller_server-7] [INFO] [1795791613.400514497] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-7] [INFO] [1795791613.900586142] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[spawn_entity.py-2] [INFO] [1795791614.243844411] [spawn_entity]: Calling service /spawn_entity
+[controller_server-7] [INFO] [1795791614.400576839] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[spawn_entity.py-2] [INFO] [1795791614.547367373] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [turtlebot3_waffle]
+[INFO] [spawn_entity.py-2]: process has finished cleanly [pid 77497]
+[controller_server-7] [INFO] [1795791614.900581154] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[gzserver-1] [INFO] [1795791615.156540869] [intel_realsense_r200_depth_driver]: Publishing camera info to [/intel_realsense_r200_depth/camera_info]
+[gzserver-1] [INFO] [1795791615.159599144] [intel_realsense_r200_depth_driver]: Publishing depth camera info to [/intel_realsense_r200_depth/depth/camera_info]
+[gzserver-1] [INFO] [1795791615.160463359] [intel_realsense_r200_depth_driver]: Publishing pointcloud to [/intel_realsense_r200_depth/points]
+[gzserver-1] [INFO] [1795791615.269104820] [turtlebot3_diff_drive]: Wheel pair 1 separation set to [0.287000m]
+[gzserver-1] [INFO] [1795791615.269171099] [turtlebot3_diff_drive]: Wheel pair 1 diameter set to [0.066000m]
+[gzserver-1] [INFO] [1795791615.270887306] [turtlebot3_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1795791615.273462421] [turtlebot3_diff_drive]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1795791615.276776315] [turtlebot3_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-1] [INFO] [1795791615.290814255] [turtlebot3_joint_state]: Going to publish joint [wheel_left_joint]
+[gzserver-1] [INFO] [1795791615.290892686] [turtlebot3_joint_state]: Going to publish joint [wheel_right_joint]
+[controller_server-7] [INFO] [1795791615.400747568] [local_costmap.local_costmap]: start
+[amcl-5] [INFO] [1795791615.497010865] [amcl]: createLaserObject
+[controller_server-7] [INFO] [1795791615.601721873] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1795791615.706330563] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-14] [INFO] [1795791615.706435115] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-8] [INFO] [1795791615.706760086] [smoother_server]: Activating
+[smoother_server-8] [INFO] [1795791615.706840613] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1795791615.810819686] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-14] [INFO] [1795791615.810876327] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-9] [INFO] [1795791615.811190612] [planner_server]: Activating
+[planner_server-9] [INFO] [1795791615.811280149] [global_costmap.global_costmap]: Activating
+[planner_server-9] [INFO] [1795791615.811322053] [global_costmap.global_costmap]: Checking transform
+[planner_server-9] [INFO] [1795791615.811407050] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 0.667000 but the earliest data is at time 1.357000, when looking up transform from frame [base_link] to frame [map]
+[planner_server-9] [INFO] [1795791616.311453613] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1.143000 but the earliest data is at time 1.357000, when looking up transform from frame [base_link] to frame [map]
+[planner_server-9] [INFO] [1795791616.811513235] [global_costmap.global_costmap]: start
+[planner_server-9] [INFO] [1795791617.862566115] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1795791617.863866418] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1795791617.968136936] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-14] [INFO] [1795791617.968198466] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-10] [INFO] [1795791617.968524834] [behavior_server]: Activating
+[behavior_server-10] [INFO] [1795791617.968588041] [behavior_server]: Activating spin
+[behavior_server-10] [INFO] [1795791617.968618352] [behavior_server]: Activating backup
+[behavior_server-10] [INFO] [1795791617.968644961] [behavior_server]: Activating drive_on_heading
+[behavior_server-10] [INFO] [1795791617.968671640] [behavior_server]: Activating assisted_teleop
+[behavior_server-10] [INFO] [1795791617.968696085] [behavior_server]: Activating wait
+[behavior_server-10] [INFO] [1795791617.968728980] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1795791618.073151193] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-14] [INFO] [1795791618.073216005] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-11] [INFO] [1795791618.073520024] [bt_navigator]: Activating
+[bt_navigator-11] [INFO] [1795791618.130059747] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1795791618.235016734] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-14] [INFO] [1795791618.235088740] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-12] [INFO] [1795791618.235484739] [waypoint_follower]: Activating
+[waypoint_follower-12] [INFO] [1795791618.235574206] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1795791618.340455834] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-14] [INFO] [1795791618.340534824] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-13] [INFO] [1795791618.340915458] [velocity_smoother]: Activating
+[velocity_smoother-13] [INFO] [1795791618.341007579] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1795791618.445896121] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-14] [INFO] [1795791618.445977905] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-14] [INFO] [1795791618.446002280] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[ros_tree-17] [INFO] [1795791618.772447320] [behavior_tree_runner]: Waiting for /start_inspection
+[ros_tree-17] [INFO] [1795791618.915041722] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791618.915138033] [behavior_tree_runner]: Station: checking...
+[ros_tree-17] [INFO] [1795791618.915375982] [behavior_tree_runner]: Station: request sent -> RUNNING
+[ros_tree-17] [INFO] [1795791618.915409785] [behavior_tree_runner]: Tree status: RUNNING
+[mock_station-15] [INFO] [1795791618.916390425] [mock_station]: Received /check_station request
+[ros_tree-17] [INFO] [1795791619.414066357] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791619.414160364] [behavior_tree_runner]: Tree status: RUNNING
+[mock_station-15] [INFO] [1795791619.717294998] [mock_station]: Reply: station ready
+[ros_tree-17] [INFO] [1795791619.922771051] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791619.922881190] [behavior_tree_runner]: Station: station ready -> SUCCESS
+[ros_tree-17] [INFO] [1795791619.922931685] [behavior_tree_runner]: Trace[A]: START
+[ros_tree-17] [INFO] [1795791619.923566891] [behavior_tree_runner]: Move: goal sent (1.5, -0.55) -> RUNNING
+[ros_tree-17] [INFO] [1795791619.923615431] [behavior_tree_runner]: Tree status: RUNNING
+[bt_navigator-11] [INFO] [1795791619.924092725] [bt_navigator]: Begin navigating from current location (-2.00, -0.50) to (1.50, -0.55)
+[ros_tree-17] [INFO] [1795791619.954556333] [behavior_tree_runner]: Move: goal accepted
+[ros_tree-17] [INFO] [1795791619.975247972] [behavior_tree_runner]: Move: distance remaining = 0.0 m
+[controller_server-7] [INFO] [1795791620.024855678] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-7] [WARN] [1795791620.024936554] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[ros_tree-17] [INFO] [1795791620.026186222] [behavior_tree_runner]: Move: distance remaining = 3.6 m
+[ros_tree-17] [INFO] [1795791620.077038916] [behavior_tree_runner]: Move: distance remaining = 3.6 m
+[ros_tree-17] [INFO] [1795791620.128010341] [behavior_tree_runner]: Move: distance remaining = 3.6 m
+[ros_tree-17] [INFO] [1795791620.178966260] [behavior_tree_runner]: Move: distance remaining = 3.6 m
+[ros_tree-17] [INFO] [1795791620.229880834] [behavior_tree_runner]: Move: distance remaining = 3.6 m
+[ros_tree-17] [INFO] [1795791620.280740792] [behavior_tree_runner]: Move: distance remaining = 3.5 m
+[ros_tree-17] [INFO] [1795791620.331687353] [behavior_tree_runner]: Move: distance remaining = 3.5 m
+[ros_tree-17] [INFO] [1795791620.382589704] [behavior_tree_runner]: Move: distance remaining = 3.5 m
+[ros_tree-17] [INFO] [1795791620.423355376] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791620.423447427] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791620.433625592] [behavior_tree_runner]: Move: distance remaining = 3.5 m
+[ros_tree-17] [INFO] [1795791620.484417036] [behavior_tree_runner]: Move: distance remaining = 3.5 m
+[ros_tree-17] [INFO] [1795791620.525159590] [behavior_tree_runner]: Move: distance remaining = 3.5 m
+[ros_tree-17] [INFO] [1795791620.576258894] [behavior_tree_runner]: Move: distance remaining = 3.5 m
+[ros_tree-17] [INFO] [1795791620.627171302] [behavior_tree_runner]: Move: distance remaining = 3.4 m
+[ros_tree-17] [INFO] [1795791620.678034962] [behavior_tree_runner]: Move: distance remaining = 3.4 m
+[ros_tree-17] [INFO] [1795791620.728922577] [behavior_tree_runner]: Move: distance remaining = 3.4 m
+[ros_tree-17] [INFO] [1795791620.779897144] [behavior_tree_runner]: Move: distance remaining = 3.4 m
+[ros_tree-17] [INFO] [1795791620.830920460] [behavior_tree_runner]: Move: distance remaining = 3.4 m
+[ros_tree-17] [INFO] [1795791620.881817085] [behavior_tree_runner]: Move: distance remaining = 3.4 m
+[ros_tree-17] [INFO] [1795791620.922614115] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791620.922725791] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791620.932925468] [behavior_tree_runner]: Move: distance remaining = 3.4 m
+[ros_tree-17] [INFO] [1795791620.983776137] [behavior_tree_runner]: Move: distance remaining = 3.3 m
+[ros_tree-17] [INFO] [1795791621.024519389] [behavior_tree_runner]: Move: distance remaining = 3.3 m
+[ros_tree-17] [INFO] [1795791621.075392756] [behavior_tree_runner]: Move: distance remaining = 3.3 m
+[ros_tree-17] [INFO] [1795791621.126282396] [behavior_tree_runner]: Move: distance remaining = 3.3 m
+[controller_server-7] [INFO] [1795791621.175162635] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791621.177371433] [behavior_tree_runner]: Move: distance remaining = 3.3 m
+[ros_tree-17] [INFO] [1795791621.228264146] [behavior_tree_runner]: Move: distance remaining = 3.3 m
+[ros_tree-17] [INFO] [1795791621.279096935] [behavior_tree_runner]: Move: distance remaining = 3.3 m
+[ros_tree-17] [INFO] [1795791621.329995864] [behavior_tree_runner]: Move: distance remaining = 3.3 m
+[ros_tree-17] [INFO] [1795791621.380982304] [behavior_tree_runner]: Move: distance remaining = 3.2 m
+[ros_tree-17] [INFO] [1795791621.421739943] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791621.421857207] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791621.432061283] [behavior_tree_runner]: Move: distance remaining = 3.2 m
+[ros_tree-17] [INFO] [1795791621.482912371] [behavior_tree_runner]: Move: distance remaining = 3.2 m
+[ros_tree-17] [INFO] [1795791621.533895947] [behavior_tree_runner]: Move: distance remaining = 3.2 m
+[ros_tree-17] [INFO] [1795791621.574707434] [behavior_tree_runner]: Move: distance remaining = 3.2 m
+[ros_tree-17] [INFO] [1795791621.625663982] [behavior_tree_runner]: Move: distance remaining = 3.2 m
+[ros_tree-17] [INFO] [1795791621.676496632] [behavior_tree_runner]: Move: distance remaining = 3.2 m
+[ros_tree-17] [INFO] [1795791621.727456113] [behavior_tree_runner]: Move: distance remaining = 3.1 m
+[ros_tree-17] [INFO] [1795791621.778463226] [behavior_tree_runner]: Move: distance remaining = 3.1 m
+[ros_tree-17] [INFO] [1795791621.829367812] [behavior_tree_runner]: Move: distance remaining = 3.1 m
+[ros_tree-17] [INFO] [1795791621.880174970] [behavior_tree_runner]: Move: distance remaining = 3.1 m
+[ros_tree-17] [INFO] [1795791621.921129072] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791621.921229713] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791621.931453695] [behavior_tree_runner]: Move: distance remaining = 3.1 m
+[ros_tree-17] [INFO] [1795791621.982554814] [behavior_tree_runner]: Move: distance remaining = 3.1 m
+[ros_tree-17] [INFO] [1795791622.033462682] [behavior_tree_runner]: Move: distance remaining = 3.1 m
+[ros_tree-17] [INFO] [1795791622.084338074] [behavior_tree_runner]: Move: distance remaining = 3.1 m
+[ros_tree-17] [INFO] [1795791622.125093758] [behavior_tree_runner]: Move: distance remaining = 3.0 m
+[ros_tree-17] [INFO] [1795791622.176100382] [behavior_tree_runner]: Move: distance remaining = 3.0 m
+[ros_tree-17] [INFO] [1795791622.227098066] [behavior_tree_runner]: Move: distance remaining = 3.0 m
+[ros_tree-17] [INFO] [1795791622.277912486] [behavior_tree_runner]: Move: distance remaining = 3.0 m
+[controller_server-7] [INFO] [1795791622.325167241] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791622.328845707] [behavior_tree_runner]: Move: distance remaining = 3.0 m
+[ros_tree-17] [INFO] [1795791622.379866997] [behavior_tree_runner]: Move: distance remaining = 3.0 m
+[ros_tree-17] [INFO] [1795791622.420643633] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791622.420728979] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791622.430941087] [behavior_tree_runner]: Move: distance remaining = 3.0 m
+[ros_tree-17] [INFO] [1795791622.481756905] [behavior_tree_runner]: Move: distance remaining = 3.0 m
+[ros_tree-17] [INFO] [1795791622.532719249] [behavior_tree_runner]: Move: distance remaining = 2.9 m
+[ros_tree-17] [INFO] [1795791622.583685854] [behavior_tree_runner]: Move: distance remaining = 2.9 m
+[ros_tree-17] [INFO] [1795791622.634645404] [behavior_tree_runner]: Move: distance remaining = 2.9 m
+[ros_tree-17] [INFO] [1795791622.675285711] [behavior_tree_runner]: Move: distance remaining = 2.9 m
+[ros_tree-17] [INFO] [1795791622.726220817] [behavior_tree_runner]: Move: distance remaining = 2.9 m
+[ros_tree-17] [INFO] [1795791622.777271021] [behavior_tree_runner]: Move: distance remaining = 2.9 m
+[ros_tree-17] [INFO] [1795791622.828185105] [behavior_tree_runner]: Move: distance remaining = 2.9 m
+[ros_tree-17] [INFO] [1795791622.879051069] [behavior_tree_runner]: Move: distance remaining = 2.8 m
+[ros_tree-17] [INFO] [1795791622.919851451] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791622.919948810] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791622.930158753] [behavior_tree_runner]: Move: distance remaining = 2.8 m
+[ros_tree-17] [INFO] [1795791622.981128011] [behavior_tree_runner]: Move: distance remaining = 2.8 m
+[ros_tree-17] [INFO] [1795791623.032065911] [behavior_tree_runner]: Move: distance remaining = 2.8 m
+[ros_tree-17] [INFO] [1795791623.082906941] [behavior_tree_runner]: Move: distance remaining = 2.8 m
+[ros_tree-17] [INFO] [1795791623.133865444] [behavior_tree_runner]: Move: distance remaining = 2.8 m
+[ros_tree-17] [INFO] [1795791623.174695368] [behavior_tree_runner]: Move: distance remaining = 2.8 m
+[ros_tree-17] [INFO] [1795791623.225525922] [behavior_tree_runner]: Move: distance remaining = 2.8 m
+[ros_tree-17] [INFO] [1795791623.276320298] [behavior_tree_runner]: Move: distance remaining = 2.7 m
+[ros_tree-17] [INFO] [1795791623.327251772] [behavior_tree_runner]: Move: distance remaining = 2.7 m
+[ros_tree-17] [INFO] [1795791623.378247989] [behavior_tree_runner]: Move: distance remaining = 2.7 m
+[ros_tree-17] [INFO] [1795791623.419267812] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791623.419350154] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791623.429550250] [behavior_tree_runner]: Move: distance remaining = 2.7 m
+[controller_server-7] [INFO] [1795791623.475164994] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791623.480346442] [behavior_tree_runner]: Move: distance remaining = 2.7 m
+[ros_tree-17] [INFO] [1795791623.531278405] [behavior_tree_runner]: Move: distance remaining = 2.7 m
+[ros_tree-17] [INFO] [1795791623.582330355] [behavior_tree_runner]: Move: distance remaining = 2.7 m
+[ros_tree-17] [INFO] [1795791623.633280267] [behavior_tree_runner]: Move: distance remaining = 2.6 m
+[ros_tree-17] [INFO] [1795791623.684144135] [behavior_tree_runner]: Move: distance remaining = 2.6 m
+[ros_tree-17] [INFO] [1795791623.724922168] [behavior_tree_runner]: Move: distance remaining = 2.6 m
+[ros_tree-17] [INFO] [1795791623.775922645] [behavior_tree_runner]: Move: distance remaining = 2.6 m
+[ros_tree-17] [INFO] [1795791623.826844551] [behavior_tree_runner]: Move: distance remaining = 2.6 m
+[ros_tree-17] [INFO] [1795791623.877671822] [behavior_tree_runner]: Move: distance remaining = 2.6 m
+[ros_tree-17] [INFO] [1795791623.918421359] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791623.918516762] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791623.928721397] [behavior_tree_runner]: Move: distance remaining = 2.6 m
+[ros_tree-17] [INFO] [1795791623.979812529] [behavior_tree_runner]: Move: distance remaining = 2.6 m
+[ros_tree-17] [INFO] [1795791624.030752523] [behavior_tree_runner]: Move: distance remaining = 2.5 m
+[ros_tree-17] [INFO] [1795791624.081570715] [behavior_tree_runner]: Move: distance remaining = 2.5 m
+[ros_tree-17] [INFO] [1795791624.132511966] [behavior_tree_runner]: Move: distance remaining = 2.5 m
+[ros_tree-17] [INFO] [1795791624.183487091] [behavior_tree_runner]: Move: distance remaining = 2.5 m
+[ros_tree-17] [INFO] [1795791624.234416260] [behavior_tree_runner]: Move: distance remaining = 2.5 m
+[ros_tree-17] [INFO] [1795791624.275026953] [behavior_tree_runner]: Move: distance remaining = 2.5 m
+[ros_tree-17] [INFO] [1795791624.325906046] [behavior_tree_runner]: Move: distance remaining = 2.5 m
+[ros_tree-17] [INFO] [1795791624.376962675] [behavior_tree_runner]: Move: distance remaining = 2.4 m
+[ros_tree-17] [INFO] [1795791624.417698942] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791624.417791412] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791624.428000307] [behavior_tree_runner]: Move: distance remaining = 2.4 m
+[ros_tree-17] [INFO] [1795791624.478824435] [behavior_tree_runner]: Move: distance remaining = 2.4 m
+[ros_tree-17] [INFO] [1795791624.529693401] [behavior_tree_runner]: Move: distance remaining = 2.4 m
+[ros_tree-17] [INFO] [1795791624.580733687] [behavior_tree_runner]: Move: distance remaining = 2.4 m
+[controller_server-7] [INFO] [1795791624.625162947] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791624.631671866] [behavior_tree_runner]: Move: distance remaining = 2.4 m
+[ros_tree-17] [INFO] [1795791624.682453949] [behavior_tree_runner]: Move: distance remaining = 2.4 m
+[ros_tree-17] [INFO] [1795791624.733357207] [behavior_tree_runner]: Move: distance remaining = 2.4 m
+[ros_tree-17] [INFO] [1795791624.784373189] [behavior_tree_runner]: Move: distance remaining = 2.4 m
+[ros_tree-17] [INFO] [1795791624.825084872] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791624.875893565] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791624.916649109] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791624.916740740] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791624.926929242] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791624.977946062] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791625.028864056] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791625.079697472] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791625.130634184] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791625.181728178] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791625.232663632] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791625.283490274] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791625.334413925] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791625.375264592] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791625.416032986] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791625.416132719] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791625.426326948] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791625.477157082] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791625.528103362] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791625.579187229] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791625.630093070] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791625.680973350] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791625.731915300] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[controller_server-7] [INFO] [1795791625.775167456] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791625.783048964] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791625.834059777] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791625.874764685] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791625.915529936] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791625.915623383] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791625.925855885] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791625.976982844] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791626.027925981] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791626.078811498] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791626.129747022] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791626.180723333] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791626.231754330] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791626.282727848] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791626.333643956] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791626.384700025] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791626.415267975] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791626.415361282] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791626.425556279] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791626.476354007] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791626.527269905] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791626.578314591] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791626.629265410] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791626.680167829] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791626.731105378] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791626.782062274] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791626.832984458] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791626.883810331] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791626.914422210] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791626.914515099] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791626.924733772] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[controller_server-7] [INFO] [1795791626.925163854] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791626.975665874] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791627.026626610] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791627.077470991] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791627.128400299] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791627.179372628] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791627.230335599] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791627.281174882] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791627.332297650] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791627.383295332] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791627.413838138] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791627.413933890] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791627.434239236] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791627.474873744] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791627.525777769] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791627.576697858] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791627.627634289] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791627.678464492] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791627.729415660] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791627.780373603] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791627.831408231] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791627.882251075] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791627.923001450] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791627.923087773] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791627.933283608] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791627.984169405] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791628.024922154] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[controller_server-7] [INFO] [1795791628.075164573] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791628.075760807] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791628.126694025] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791628.177660349] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791628.228781440] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791628.279599420] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791628.330512175] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791628.381426956] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791628.422181590] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791628.422269730] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791628.432456485] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791628.483257564] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791628.534163963] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791628.574907633] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791628.625869346] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791628.676697104] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791628.727606297] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791628.778551668] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791628.829542296] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791628.880361184] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791628.921122035] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791628.921230289] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791628.931438765] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791628.982341323] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791629.033385239] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791629.084202800] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791629.124924539] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791629.175862367] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[controller_server-7] [INFO] [1795791629.225163257] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791629.226786086] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791629.277628651] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791629.328555723] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791629.379437677] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791629.420284781] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791629.420376133] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791629.430579441] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791629.481365155] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791629.532266735] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791629.583167407] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791629.634193304] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791629.674851068] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791629.725816623] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791629.776760317] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791629.827758557] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791629.878602798] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791629.919463870] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791629.919564930] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791629.929772009] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791629.980740916] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791630.031667848] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791630.082498330] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791630.133475338] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791630.184452346] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791630.225344846] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791630.276180566] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791630.327113224] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[controller_server-7] [INFO] [1795791630.375164027] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791630.378002931] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791630.418753305] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791630.418845914] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791630.429042238] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791630.479899678] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791630.530833664] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791630.581745859] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791630.632685013] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791630.683489793] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791630.734445779] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791630.775240572] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791630.826104018] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791630.876947909] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791630.917705476] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791630.917790822] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791630.927993710] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791630.978901995] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791631.029928311] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791631.080893166] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791631.131851387] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791631.182811423] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791631.233831173] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791631.274560245] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791631.325469297] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791631.376488699] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791631.417348304] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791631.417439446] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791631.427651344] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791631.478568987] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[controller_server-7] [INFO] [1795791631.525173169] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791631.529542293] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791631.580481168] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791631.631459084] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791631.682349069] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791631.733273487] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791631.784160539] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791631.824931795] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791631.875813749] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791631.916605049] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791631.916697100] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791631.926903550] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791631.977860932] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791632.028773965] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791632.079660738] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791632.130598285] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791632.181524448] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791632.232564941] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791632.283603479] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791632.334718981] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791632.375560637] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791632.416405086] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791632.416491689] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791632.426685288] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791632.477472398] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791632.528422307] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791632.579394914] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791632.630435267] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[controller_server-7] [INFO] [1795791632.675163864] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791632.681518852] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791632.732539371] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791632.783516029] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791632.834511754] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791632.875216940] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791632.916014525] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791632.916096589] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791632.926292633] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791632.977259583] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791633.028216616] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791633.079042836] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791633.129998401] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791633.180901377] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791633.231864136] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791633.282760896] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791633.333730849] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791633.374494980] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791633.415294451] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791633.415391181] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791633.425597003] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791633.476464499] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791633.527376624] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791633.578291263] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791633.629336505] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791633.680201836] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791633.731166271] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791633.782089850] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[controller_server-7] [INFO] [1795791633.825165375] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791633.833062038] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791633.883881274] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791633.914504256] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791633.914595818] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791633.924832929] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791633.975756018] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[controller_server-7] [INFO] [1795791633.978196549] [controller_server]: Reached the goal!
+[ros_tree-17] [INFO] [1795791634.026682810] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791634.077489474] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791634.128552874] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791634.179557119] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[bt_navigator-11] [INFO] [1795791634.224421695] [bt_navigator]: Goal succeeded
+[ros_tree-17] [INFO] [1795791634.240809718] [behavior_tree_runner]: Move: result -> SUCCESS
+[ros_tree-17] [INFO] [1795791634.423947468] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791634.424052159] [behavior_tree_runner]: Photo: waiting for a new image -> RUNNING
+[ros_tree-17] [INFO] [1795791634.424086102] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791634.922499295] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791634.934142868] [behavior_tree_runner]: Photo: saved /tmp/behavior_tree_migration/data/photos/A/photo_1795791634932147575.jpg -> SUCCESS
+[ros_tree-17] [INFO] [1795791634.934235477] [behavior_tree_runner]: Trace[A]: SUCCESS, elapsed=15.01 s
+[ros_tree-17] [INFO] [1795791634.934266277] [behavior_tree_runner]: Trace[B]: START
+[ros_tree-17] [INFO] [1795791634.934529857] [behavior_tree_runner]: Move: goal sent (-1, -0.5) -> RUNNING
+[ros_tree-17] [INFO] [1795791634.934562753] [behavior_tree_runner]: Tree status: RUNNING
+[bt_navigator-11] [INFO] [1795791634.934819629] [bt_navigator]: Begin navigating from current location (1.28, -0.59) to (-1.00, -0.50)
+[ros_tree-17] [INFO] [1795791634.965098853] [behavior_tree_runner]: Move: goal accepted
+[ros_tree-17] [INFO] [1795791634.985498064] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[controller_server-7] [INFO] [1795791635.035374932] [controller_server]: Received a goal, begin computing control effort.
+[ros_tree-17] [INFO] [1795791635.036462639] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.087344731] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.138301274] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.189165696] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.240084874] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.290948319] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.341892011] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.392779691] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.423390311] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791635.423480127] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791635.443788056] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.494620980] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.535360457] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.586256517] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.637195111] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.687995419] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.738903632] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.789821832] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.840781238] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.891635045] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.922225132] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791635.922319557] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791635.942632934] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791635.993582842] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.044428197] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.095364975] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.136122191] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[controller_server-7] [INFO] [1795791636.185595726] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791636.187087743] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.238067473] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.288907520] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.339921821] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.390867399] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.421416349] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791636.421503651] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791636.441836024] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.492705335] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.543568290] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.594487188] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.635285681] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.686081728] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.737095401] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.788111518] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.839057096] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.889922775] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.920511046] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791636.920626144] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791636.940961520] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791636.991902209] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.042895837] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.093724430] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.144730839] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.185494760] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.236397315] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.287235476] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[controller_server-7] [INFO] [1795791637.335600911] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791637.338110444] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.389043519] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.419564812] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791637.419652114] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791637.440116906] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.490958839] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.541927254] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.592889314] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.643832027] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.694707484] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.735427614] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.786348398] [behavior_tree_runner]: Move: distance remaining = 2.3 m
+[ros_tree-17] [INFO] [1795791637.837292997] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791637.888095749] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791637.918686883] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791637.918790947] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791637.939148532] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791637.990112757] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791638.040997502] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791638.091874495] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791638.142938732] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791638.193883820] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791638.244895117] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791638.285569990] [behavior_tree_runner]: Move: distance remaining = 2.2 m
+[ros_tree-17] [INFO] [1795791638.336455434] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791638.387363576] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791638.417894157] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791638.418016379] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791638.438456727] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[controller_server-7] [INFO] [1795791638.485593794] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791638.489281409] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791638.540181659] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791638.591123883] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791638.642103263] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791638.692922846] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791638.743822398] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791638.794751213] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791638.835548866] [behavior_tree_runner]: Move: distance remaining = 2.1 m
+[ros_tree-17] [INFO] [1795791638.886376900] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791638.916929412] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791638.917030891] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791638.937367385] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791638.988265610] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791639.039213631] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791639.089998921] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791639.140895958] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791639.191811922] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791639.242810927] [behavior_tree_runner]: Move: distance remaining = 2.0 m
+[ros_tree-17] [INFO] [1795791639.293766421] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791639.344621413] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791639.385348737] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791639.415932747] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791639.416020048] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791639.436436999] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791639.487274950] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791639.538188050] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791639.589179931] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[controller_server-7] [INFO] [1795791639.635595679] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791639.640226987] [behavior_tree_runner]: Move: distance remaining = 1.9 m
+[ros_tree-17] [INFO] [1795791639.691085053] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791639.742023435] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791639.792915374] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791639.843816252] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791639.894632971] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791639.915052716] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791639.915140227] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791639.935479374] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791639.986405954] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791640.037374368] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791640.088217277] [behavior_tree_runner]: Move: distance remaining = 1.8 m
+[ros_tree-17] [INFO] [1795791640.139099997] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791640.190010722] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791640.240991917] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791640.291943918] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791640.342997329] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791640.393927540] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791640.414307335] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791640.414394567] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791640.444997434] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791640.485674541] [behavior_tree_runner]: Move: distance remaining = 1.7 m
+[ros_tree-17] [INFO] [1795791640.536590784] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791640.587427687] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791640.638375847] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791640.689207094] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791640.740098962] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[controller_server-7] [INFO] [1795791640.785592526] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791640.791002563] [behavior_tree_runner]: Move: distance remaining = 1.6 m
+[ros_tree-17] [INFO] [1795791640.842057231] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791640.892918719] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791640.923482684] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791640.923568589] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791640.943912485] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791640.994847515] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791641.035627917] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791641.086471804] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791641.137360669] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791641.188269508] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791641.239351135] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791641.290173650] [behavior_tree_runner]: Move: distance remaining = 1.5 m
+[ros_tree-17] [INFO] [1795791641.341071106] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791641.392020942] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791641.422585745] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791641.422662919] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791641.443077774] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791641.493948969] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791641.544866329] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791641.585586598] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791641.636689875] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791641.687476283] [behavior_tree_runner]: Move: distance remaining = 1.4 m
+[ros_tree-17] [INFO] [1795791641.738409916] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791641.789321828] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791641.840274109] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791641.891095437] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791641.921754177] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791641.921867459] [behavior_tree_runner]: Tree status: RUNNING
+[controller_server-7] [INFO] [1795791641.935597815] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791641.942173222] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791641.993084715] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791642.044113751] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791642.095046825] [behavior_tree_runner]: Move: distance remaining = 1.3 m
+[ros_tree-17] [INFO] [1795791642.135777500] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791642.186734180] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791642.237956815] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791642.288753559] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791642.339681116] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791642.390578152] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791642.421114739] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791642.421204904] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791642.441667181] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791642.492475379] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791642.543341614] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791642.594253736] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791642.645173610] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791642.685866989] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791642.736786025] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791642.787727340] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791642.838777608] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791642.889615767] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791642.920246780] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791642.920339669] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791642.940672181] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791642.991569705] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791643.042522334] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[controller_server-7] [INFO] [1795791643.085598276] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791643.093368526] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791643.144292450] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791643.195160292] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791643.236056560] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791643.286908478] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791643.337846370] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.388793342] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.419383986] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791643.419483301] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791643.439908631] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.490759013] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.541741045] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.592767636] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.643809313] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.694604240] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.735362781] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.786259468] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.837262313] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791643.888084408] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791643.918659478] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791643.918761725] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791643.939168548] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791643.990101552] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791644.041075622] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791644.092013235] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791644.142933457] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791644.193873515] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[controller_server-7] [INFO] [1795791644.235577915] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791644.244957305] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791644.285710119] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791644.336657091] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791644.387569351] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791644.418156433] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791644.418250928] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791644.438634564] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791644.489516862] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791644.540503434] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791644.591470869] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791644.642573866] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791644.693331707] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791644.744312063] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791644.795297168] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791644.836065067] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791644.886998629] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791644.917635578] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791644.917738733] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791644.938061258] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791644.989025061] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791645.040051232] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791645.090855448] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791645.141837969] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791645.192728927] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791645.243768368] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791645.294574190] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791645.335354452] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[controller_server-7] [INFO] [1795791645.385597494] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791645.386311480] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791645.416832771] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791645.416933063] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791645.437314254] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.488395321] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.539377771] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.590309098] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.641357758] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.692261986] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.743213916] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.794090138] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.845126297] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.885811714] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.916425196] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791645.916520110] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791645.936854996] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791645.987784437] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.038751522] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.089716652] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.140684715] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.191584403] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.242666237] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.293451945] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.344388440] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.395292877] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.415684405] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791646.415781763] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791646.436124681] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.487048465] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[controller_server-7] [INFO] [1795791646.535591921] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791646.537920915] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.588833803] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791646.639706743] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791646.690686958] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791646.741592653] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791646.792509103] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791646.843499305] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791646.894481895] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791646.914976299] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791646.915068838] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791646.935387312] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791646.986320454] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.037242631] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.088161525] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.139066242] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.189968514] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.240887269] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.291806303] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.342740981] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.393728180] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.414135352] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791647.414239415] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791647.444820910] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.485600542] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.536529004] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.587526261] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.638508850] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[controller_server-7] [INFO] [1795791647.685597096] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791647.689441922] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.740361934] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.791275730] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.842169691] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.893101646] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791647.923633622] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791647.923719527] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791647.944035416] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791647.994992304] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.035747422] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.086827021] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.137741584] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.188669209] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.239581607] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.290533397] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.341461789] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.392409318] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.423004710] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791648.423088520] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791648.443395539] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.494347677] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.545232838] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.585980343] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.636890856] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.687784188] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.738747292] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.789672192] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[controller_server-7] [INFO] [1795791648.835593392] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791648.840600934] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.891604196] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.922234858] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791648.922335569] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791648.942683585] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791648.993555965] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.044458795] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.085237170] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.136104591] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.187001345] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.237917864] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.288936002] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.339901270] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.390881973] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.421468356] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791649.421561384] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791649.441879159] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.492768510] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.543654648] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.594663637] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.635439217] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.686404835] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.737323589] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.788259664] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.839163891] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.890135165] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791649.920812621] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791649.920896151] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791649.941222027] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[controller_server-7] [INFO] [1795791649.985594358] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791649.992181289] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.043114220] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.094099323] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.145085054] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.185841010] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.236775687] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.287757018] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.338689880] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.389586005] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.420129645] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791650.420219041] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791650.440551552] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.491500757] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.542357911] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.593267026] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.644175374] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.695108095] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.735863492] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.786779522] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.837733266] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.888733664] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.919368027] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791650.919464757] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791650.939806836] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791650.990857241] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.041812800] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.092721846] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[controller_server-7] [INFO] [1795791651.135595315] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791651.143664555] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.194559632] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.235360495] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.286261089] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.337179005] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.388111656] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.418701740] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791651.418789111] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791651.439099902] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.489942179] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.540883910] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.591855952] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.642877581] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[controller_server-7] [INFO] [1795791651.688443428] [controller_server]: Reached the goal!
+[ros_tree-17] [INFO] [1795791651.693859890] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.744807278] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.785518884] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.836400063] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.887235426] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791651.917835427] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791651.917933345] [behavior_tree_runner]: Tree status: RUNNING
+[bt_navigator-11] [INFO] [1795791651.935089339] [bt_navigator]: Goal succeeded
+[ros_tree-17] [INFO] [1795791651.948410844] [behavior_tree_runner]: Move: result -> SUCCESS
+[ros_tree-17] [INFO] [1795791652.416527227] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791652.416637576] [behavior_tree_runner]: Photo: waiting for a new image -> RUNNING
+[ros_tree-17] [INFO] [1795791652.416674312] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791652.915221889] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791652.915854790] [behavior_tree_runner]: Photo: saved /tmp/behavior_tree_migration/data/photos/B/photo_1795791652915556358.jpg -> SUCCESS
+[ros_tree-17] [INFO] [1795791652.915922955] [behavior_tree_runner]: Trace[B]: SUCCESS, elapsed=17.98 s
+[ros_tree-17] [INFO] [1795791652.916176757] [behavior_tree_runner]: Move: goal sent (-2, -0.5) -> RUNNING
+[ros_tree-17] [INFO] [1795791652.916208675] [behavior_tree_runner]: Tree status: RUNNING
+[bt_navigator-11] [INFO] [1795791652.916423716] [bt_navigator]: Begin navigating from current location (-0.81, -0.51) to (-2.00, -0.50)
+[ros_tree-17] [INFO] [1795791652.946817546] [behavior_tree_runner]: Move: goal accepted
+[ros_tree-17] [INFO] [1795791652.967236590] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[controller_server-7] [INFO] [1795791653.016944855] [controller_server]: Received a goal, begin computing control effort.
+[ros_tree-17] [INFO] [1795791653.018091996] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.068997968] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.119882988] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.170873537] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.221770220] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.272777601] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.323833242] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.374736001] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.415480432] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791653.415563962] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791653.425776976] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.476700268] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.517424166] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.568411083] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.619342757] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.670303344] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.721190808] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.772091681] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.822936542] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.873965015] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.914714404] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791653.914819376] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791653.925041958] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791653.976058698] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.016838468] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.067825944] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.118762995] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[controller_server-7] [INFO] [1795791654.167157408] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791654.169681747] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.220602874] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.271631277] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.322539693] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.373441823] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.414259098] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791654.414340532] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791654.424563883] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.475454419] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.526359343] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.567118929] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.618019383] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.669046040] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.719942303] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.770900586] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.821823738] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.872765538] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.923709643] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791654.923791427] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791654.923882988] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791654.974738604] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.025644226] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.076651467] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.117374107] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.168299564] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.219160208] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.270135810] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[controller_server-7] [INFO] [1795791655.317155889] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791655.321056308] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.371915416] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.422774244] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791655.422864270] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791655.422933552] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.473994780] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.524939862] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.575893535] [behavior_tree_runner]: Move: distance remaining = 1.2 m
+[ros_tree-17] [INFO] [1795791655.626886807] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791655.667632215] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791655.718583583] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791655.769494792] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791655.820416198] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791655.871429375] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791655.922273467] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791655.922370686] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791655.922469790] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791655.973378695] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791656.024292977] [behavior_tree_runner]: Move: distance remaining = 1.1 m
+[ros_tree-17] [INFO] [1795791656.075210402] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791656.126116931] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791656.166840059] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791656.217719211] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791656.268601087] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791656.319581717] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[planner_server-9] [WARN] [1795791656.367297623] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 10.0000 Hz
+[ros_tree-17] [INFO] [1795791656.370441733] [behavior_tree_runner]: Move: distance remaining = 1.0 m
+[ros_tree-17] [INFO] [1795791656.421302726] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791656.421391354] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791656.421470833] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[controller_server-7] [INFO] [1795791656.467158132] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791656.472316042] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791656.523249041] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791656.574281844] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791656.625190887] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791656.676148541] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791656.716890666] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791656.767861030] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791656.818751706] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791656.869616540] [behavior_tree_runner]: Move: distance remaining = 0.9 m
+[ros_tree-17] [INFO] [1795791656.920506377] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791656.920588790] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791656.920668060] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791656.971580525] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791657.022471620] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791657.073363273] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791657.124527027] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791657.175440889] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791657.226281628] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791657.266997423] [behavior_tree_runner]: Move: distance remaining = 0.8 m
+[ros_tree-17] [INFO] [1795791657.317925882] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791657.368844284] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791657.419728813] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791657.419843213] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791657.419936940] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791657.470762104] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791657.521768925] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791657.572694591] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[controller_server-7] [INFO] [1795791657.617159529] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791657.623577164] [behavior_tree_runner]: Move: distance remaining = 0.7 m
+[ros_tree-17] [INFO] [1795791657.674450589] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791657.725384007] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791657.776306390] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791657.817009892] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791657.867922847] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791657.918896005] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791657.918986100] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791657.919063484] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791657.969940819] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791658.020880104] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791658.071815407] [behavior_tree_runner]: Move: distance remaining = 0.6 m
+[ros_tree-17] [INFO] [1795791658.122829561] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791658.173761302] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791658.224702612] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791658.275552150] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791658.326499955] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791658.367229997] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791658.418063822] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791658.418152799] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791658.418230183] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791658.469070712] [behavior_tree_runner]: Move: distance remaining = 0.5 m
+[ros_tree-17] [INFO] [1795791658.519930866] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791658.570838792] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791658.621695105] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791658.672608059] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791658.723539940] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[controller_server-7] [INFO] [1795791658.767158613] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791658.774463650] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791658.825350064] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791658.876189336] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791658.916955277] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791658.917051867] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791658.917143778] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791658.968067767] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791659.019025559] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791659.069914976] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791659.120807746] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791659.171787049] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791659.222707057] [behavior_tree_runner]: Move: distance remaining = 0.4 m
+[ros_tree-17] [INFO] [1795791659.273560785] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.324519555] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.375534337] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.416230646] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791659.416313827] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791659.426505608] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.467240679] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.518136172] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.569090612] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.620007826] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.670915262] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.721855035] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.772768687] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.823652448] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.874556881] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.915279310] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791659.915387145] [behavior_tree_runner]: Tree status: RUNNING
+[controller_server-7] [INFO] [1795791659.917158456] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791659.925606444] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791659.976663690] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.017367262] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.068241244] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.119220686] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.170079582] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.220925768] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.271766505] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.322629453] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.373544013] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.414327762] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791660.414417438] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791660.424617112] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.475456383] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.526432473] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.567221809] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.618187842] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.669126637] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.720006835] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.770929357] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.821911174] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.872783200] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.923667728] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791660.923750630] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791660.923834160] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791660.974764224] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791661.025772720] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[controller_server-7] [INFO] [1795791661.067158989] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791661.076690213] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791661.117446026] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791661.168454173] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791661.219334719] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791661.270212124] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791661.321192194] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791661.372128265] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791661.422951681] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791661.423038983] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791661.423111897] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791661.473946419] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791661.524832064] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791661.575736077] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791661.626650567] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791661.667344431] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791661.718319752] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791661.769249886] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791661.820132528] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791661.871021386] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791661.921913317] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791661.922033025] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791661.922139253] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791661.973024200] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.023938759] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.074809528] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.125831573] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.176793345] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[controller_server-7] [INFO] [1795791662.217159793] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791662.217551113] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.268462040] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.319358860] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.370295349] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.421143210] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791662.421224156] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791662.421295813] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.472150029] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.523067452] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.574003382] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.624914799] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.675720266] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.726596413] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.767340771] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.818307711] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.869219127] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.920150029] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791662.920236842] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791662.920311642] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791662.971192258] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.022104024] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.073003567] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.123929579] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.174874170] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.225760303] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.276587281] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.317342116] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[controller_server-7] [INFO] [1795791663.367157864] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791663.368309754] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.419135545] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791663.419225640] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791663.419331379] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.470141875] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.520992040] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.571945710] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.622884085] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.673832726] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.724818453] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.775750961] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.826680885] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.867378240] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.918297059] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791663.918378564] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791663.918448754] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791663.969268329] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.020166824] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.071058056] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.122032678] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.172948074] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.223870735] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.274702112] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.325544036] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.376574531] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.417246603] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791664.417341447] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791664.417432520] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.468287504] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[controller_server-7] [INFO] [1795791664.517162631] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791664.519298374] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.570152869] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.621080558] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.671997421] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.722858551] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.773815922] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.824734741] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.875606696] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.916405251] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791664.916527543] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791664.926755851] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791664.967519974] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.018415536] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.069325275] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.120278036] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.171168499] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.222058124] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.272926797] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.323824733] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.374700110] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.415398093] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791665.415489445] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791665.425673824] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.476516445] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.517241108] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.568148123] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.619123443] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[controller_server-7] [INFO] [1795791665.667156704] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791665.670072293] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.721091124] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.772003518] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.822905435] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.873756996] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.914459798] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791665.914558973] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791665.924772684] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791665.975761623] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.026735127] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.067478507] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.118533445] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.169623863] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.220588008] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.271424414] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.322304400] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.373235301] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.413936078] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791666.414020516] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791666.424215580] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.475040322] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.526027025] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.566838291] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.617744258] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.668634721] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791666.719556612] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791666.770469005] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[controller_server-7] [INFO] [1795791666.817159569] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791666.821347245] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.872233238] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.923167002] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791666.923273999] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791666.923354316] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791666.974201268] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791667.025090054] [behavior_tree_runner]: Move: distance remaining = 0.3 m
+[ros_tree-17] [INFO] [1795791667.076006078] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.126997182] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.167713742] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.218589189] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.269427340] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.320390926] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.371282855] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.422081546] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791667.422166962] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791667.422244276] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.473091995] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.524030578] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.574949466] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.625855154] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.676667743] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.717556043] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.768464873] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.819369094] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.870244750] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791667.921095613] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791667.921183264] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791667.921264349] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[controller_server-7] [INFO] [1795791667.967157886] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791667.972144545] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.022984302] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.073817145] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.124776122] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.175697453] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.226530995] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.267235752] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.318192423] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.369108447] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.419952744] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791668.420038299] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791668.420120712] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.470940774] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.522062131] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.572928987] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.623842077] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.674699365] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.725641160] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.776594828] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.817304963] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.868212676] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.919198890] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791668.919287798] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791668.919518762] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791668.970407828] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791669.021267140] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791669.072130504] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[controller_server-7] [INFO] [1795791669.117158428] [controller_server]: Passing new path to controller.
+[ros_tree-17] [INFO] [1795791669.123092692] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791669.174072062] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[controller_server-7] [INFO] [1795791669.220015534] [controller_server]: Reached the goal!
+[ros_tree-17] [INFO] [1795791669.224926974] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791669.275763239] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791669.326776761] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791669.367539765] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[ros_tree-17] [INFO] [1795791669.418382665] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791669.418460189] [behavior_tree_runner]: Tree status: RUNNING
+[ros_tree-17] [INFO] [1795791669.418530868] [behavior_tree_runner]: Move: distance remaining = 0.2 m
+[bt_navigator-11] [INFO] [1795791669.466690051] [bt_navigator]: Goal succeeded
+[ros_tree-17] [INFO] [1795791669.479492355] [behavior_tree_runner]: Move: result -> SUCCESS
+[ros_tree-17] [INFO] [1795791669.916855247] [behavior_tree_runner]: Battery: 80.0% -> OK
+[ros_tree-17] [INFO] [1795791669.916960637] [behavior_tree_runner]: Tree status: SUCCESS
+[ros_tree-17] [INFO] [1795791669.916985850] [behavior_tree_runner]: Mission 1 finished: SUCCESS, elapsed=51.14 s
+[ros_tree-17] [INFO] [1795791669.917203475] [behavior_tree_runner]: Report: saved /tmp/behavior_tree_migration/data/reports/mission_1795791669917129304.txt
+[ros_tree-17] [INFO] [1795791669.917241608] [behavior_tree_runner]: Tree finished; press Ctrl+C to exit.
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[map_server-4] [INFO] [1795791670.143718619] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-4] [INFO] [1795791670.143838327] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[velocity_smoother-13] [INFO] [1795791670.143668054] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-13] [INFO] [1795791670.143780638] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[lifecycle_manager-14] [INFO] [1795791670.143678041] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-14] [INFO] [1795791670.143772955] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[lifecycle_manager-14] [INFO] [1795791670.143882676] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[waypoint_follower-12] [INFO] [1795791670.143682860] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[waypoint_follower-12] [INFO] [1795791670.143825336] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[waypoint_follower-12] [INFO] [1795791670.143928212] [waypoint_follower]: Deactivating
+[controller_server-7] [INFO] [1795791670.143689076] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-7] [INFO] [1795791670.143770022] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-7] [INFO] [1795791670.143892523] [controller_server]: Deactivating
+[smoother_server-8] [INFO] [1795791670.143695292] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[smoother_server-8] [INFO] [1795791670.143765762] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[smoother_server-8] [INFO] [1795791670.143886866] [smoother_server]: Deactivating
+[smoother_server-8] [INFO] [1795791670.143931565] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[amcl-5] [INFO] [1795791670.143696200] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-5] [INFO] [1795791670.143771489] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-5] [INFO] [1795791670.143892523] [amcl]: Deactivating
+[amcl-5] [INFO] [1795791670.143933939] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[planner_server-9] [INFO] [1795791670.143692848] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-9] [INFO] [1795791670.143749209] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-9] [INFO] [1795791670.143886866] [planner_server]: Deactivating
+[INFO] [ros_tree-17]: sending signal 'SIGINT' to process[ros_tree-17]
+[INFO] [bt_scene_observer-16]: sending signal 'SIGINT' to process[bt_scene_observer-16]
+[INFO] [mock_station-15]: sending signal 'SIGINT' to process[mock_station-15]
+[INFO] [lifecycle_manager-14]: sending signal 'SIGINT' to process[lifecycle_manager-14]
+[INFO] [velocity_smoother-13]: sending signal 'SIGINT' to process[velocity_smoother-13]
+[INFO] [waypoint_follower-12]: sending signal 'SIGINT' to process[waypoint_follower-12]
+[INFO] [bt_navigator-11]: sending signal 'SIGINT' to process[bt_navigator-11]
+[INFO] [behavior_server-10]: sending signal 'SIGINT' to process[behavior_server-10]
+[ERROR] [velocity_smoother-13]: process has died [pid 77519, exit code -2, cmd '/opt/ros/humble/lib/nav2_velocity_smoother/velocity_smoother --ros-args --log-level info --ros-args -r __node:=velocity_smoother --params-file /tmp/launch_params_9qr4l92t -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav -r cmd_vel_smoothed:=cmd_vel'].
+[INFO] [planner_server-9]: sending signal 'SIGINT' to process[planner_server-9]
+[ERROR] [bt_scene_observer-16]: process has died [pid 77525, exit code -2, cmd '/tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/bt_scene_observer --ros-args --params-file /tmp/launch_params_lngtetzg'].
+[ERROR] [waypoint_follower-12]: process has died [pid 77517, exit code -2, cmd '/opt/ros/humble/lib/nav2_waypoint_follower/waypoint_follower --ros-args --log-level info --ros-args -r __node:=waypoint_follower --params-file /tmp/launch_params_9qr4l92t -r /tf:=tf -r /tf_static:=tf_static'].
+[INFO] [smoother_server-8]: sending signal 'SIGINT' to process[smoother_server-8]
+[INFO] [controller_server-7]: sending signal 'SIGINT' to process[controller_server-7]
+[INFO] [lifecycle_manager-6]: sending signal 'SIGINT' to process[lifecycle_manager-6]
+[INFO] [amcl-5]: sending signal 'SIGINT' to process[amcl-5]
+[INFO] [map_server-4]: sending signal 'SIGINT' to process[map_server-4]
+[INFO] [robot_state_publisher-3]: sending signal 'SIGINT' to process[robot_state_publisher-3]
+[ERROR] [smoother_server-8]: process has died [pid 77509, exit code -2, cmd '/opt/ros/humble/lib/nav2_smoother/smoother_server --ros-args --log-level info --ros-args -r __node:=smoother_server --params-file /tmp/launch_params_9qr4l92t -r /tf:=tf -r /tf_static:=tf_static'].
+[ERROR] [lifecycle_manager-6]: process has died [pid 77505, exit code -2, cmd '/opt/ros/humble/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args --log-level info --ros-args -r __node:=lifecycle_manager_localization --params-file /tmp/launch_params_1kyov5zk --params-file /tmp/launch_params__nosc024 --params-file /tmp/launch_params_jab60yjp'].
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[ERROR] [amcl-5]: process has died [pid 77503, exit code -2, cmd '/opt/ros/humble/lib/nav2_amcl/amcl --ros-args --log-level info --ros-args -r __node:=amcl --params-file /tmp/launch_params_oa7tmmo7 -r /tf:=tf -r /tf_static:=tf_static'].
+[behavior_server-10] [INFO] [1795791670.143792930] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-10] [INFO] [1795791670.143871711] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-10] [INFO] [1795791670.143959222] [behavior_server]: Deactivating
+[behavior_server-10] [INFO] [1795791670.144003711] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[ERROR] [map_server-4]: process has died [pid 77501, exit code -2, cmd '/opt/ros/humble/lib/nav2_map_server/map_server --ros-args --log-level info --ros-args -r __node:=map_server --params-file /tmp/launch_params_oa7tmmo7 -r /tf:=tf -r /tf_static:=tf_static'].
+[map_server-4] [INFO] [1795791670.143950701] [map_server]: Deactivating
+[map_server-4] [INFO] [1795791670.143993584] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[ERROR] [robot_state_publisher-3]: process has died [pid 77499, exit code -2, cmd '/opt/ros/humble/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher -r __ns:=/ --params-file /tmp/launch_params_wdkk7enb -r /tf:=tf -r /tf_static:=tf_static'].
+[velocity_smoother-13] [INFO] [1795791670.143927304] [velocity_smoother]: Deactivating
+[velocity_smoother-13] [INFO] [1795791670.143977939] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[waypoint_follower-12] [INFO] [1795791670.143975076] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[controller_server-7] [INFO] [1795791670.143956428] [local_costmap.local_costmap]: Deactivating
+[ERROR] [mock_station-15]: process has died [pid 77523, exit code -2, cmd '/tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/mock_station --ros-args --params-file /tmp/launch_params_hm0_edhk'].
+[planner_server-9] [INFO] [1795791670.143964460] [global_costmap.global_costmap]: Deactivating
+[robot_state_publisher-3] [INFO] [1795791670.144144231] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-11] [INFO] [1795791670.144206948] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-11] [INFO] [1795791670.144649113] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-11] [INFO] [1795791670.144753595] [bt_navigator]: Deactivating
+[bt_navigator-11] [INFO] [1795791670.144985188] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-6] [INFO] [1795791670.144425621] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-6] [INFO] [1795791670.144498395] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[lifecycle_manager-6] [INFO] [1795791670.144578084] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[ros_tree-17] [INFO] [1795791670.151757686] [behavior_tree_runner]: Shutdown: requesting stop
+[ros_tree-17] [INFO] [1795791670.151858886] [behavior_tree_runner]: Shutdown: no pending navigation task
+[amcl-5] [INFO] [1795791670.154246685] [amcl]: Cleaning up
+[map_server-4] [INFO] [1795791670.154294736] [map_server]: Cleaning up
+[map_server-4] [INFO] [1795791670.154396355] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[behavior_server-10] [INFO] [1795791670.154374983] [behavior_server]: Cleaning up
+[velocity_smoother-13] [INFO] [1795791670.154458164] [velocity_smoother]: Cleaning up
+[velocity_smoother-13] [INFO] [1795791670.154518228] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[waypoint_follower-12] [INFO] [1795791670.155200995] [waypoint_follower]: Cleaning up
+[smoother_server-8] [INFO] [1795791670.155293534] [smoother_server]: Cleaning up
+[bt_navigator-11] [INFO] [1795791670.155422322] [bt_navigator]: Cleaning up
+[velocity_smoother-13] [INFO] [1795791670.160687926] [velocity_smoother]: Destroying
+[map_server-4] [INFO] [1795791670.160828027] [map_server]: Destroying
+[behavior_server-10] [INFO] [1795791670.162887853] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[waypoint_follower-12] [INFO] [1795791670.163333230] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[amcl-5] [INFO] [1795791670.163522569] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[mock_station-15] Traceback (most recent call last):
+[mock_station-15]   File "/tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/mock_station", line 77, in <module>
+[mock_station-15]     main()
+[mock_station-15]   File "/tmp/behavior_tree_migration/install/behavior_tree_ros/lib/behavior_tree_ros/mock_station", line 71, in main
+[mock_station-15]     node.destroy_node()
+[mock_station-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1696, in destroy_node
+[mock_station-15]     self.__node.destroy_when_not_in_use()
+[mock_station-15] KeyboardInterrupt
+[waypoint_follower-12] [INFO] [1795791670.169550001] [waypoint_follower]: Destroying
+[lifecycle_manager-6] [INFO] [1795791670.171590830] [lifecycle_manager_localization]: Destroying lifecycle_manager_localization
+[smoother_server-8] [INFO] [1795791670.173414941] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[amcl-5] [INFO] [1795791670.175607256] [amcl]: Destroying
+[behavior_server-10] [INFO] [1795791670.177042980] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[smoother_server-8] [INFO] [1795791670.177836097] [smoother_server]: Destroying
+[controller_server-7] [INFO] [1795791670.200903794] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-7] [INFO] [1795791670.211185461] [controller_server]: Cleaning up
+[controller_server-7] [INFO] [1795791670.211407835] [local_costmap.local_costmap]: Cleaning up
+[controller_server-7] [INFO] [1795791670.219502356] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-7] [INFO] [1795791670.220431314] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-7] [INFO] [1795791670.223083043] [local_costmap.local_costmap]: Destroying
+[controller_server-7] [INFO] [1795791670.227894051] [controller_server]: Destroying
+[lifecycle_manager-14] [INFO] [1795791670.328547947] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-14] [INFO] [1795791670.329646758] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[INFO] [controller_server-7]: process has finished cleanly [pid 77507]
+[INFO] [lifecycle_manager-14]: process has finished cleanly [pid 77521]
+[planner_server-9] [INFO] [1795791670.811724194] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1795791670.811777273] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[behavior_server-10] [INFO] [1795791671.794883609] [behavior_server]: Destroying
+[INFO] [behavior_server-10]: process has finished cleanly [pid 77513]
+[INFO] [ros_tree-17]: process has finished cleanly [pid 77529]
+[INFO] [gzserver-1]: process has finished cleanly [pid 77495]
+[planner_server-9] [INFO] [1795791672.785192448] [planner_server]: Cleaning up
+[planner_server-9] [INFO] [1795791672.788883623] [global_costmap.global_costmap]: Cleaning up
+[planner_server-9] [INFO] [1795791672.790153475] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1795791672.790232465] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1795791672.793196105] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-9] [INFO] [1795791672.794000606] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-9] [INFO] [1795791672.794594884] [global_costmap.global_costmap]: Destroying
+[planner_server-9] [INFO] [1795791672.798503754] [planner_server]: Destroying
+[bt_navigator-11] [INFO] [1795791672.809494029] [bt_navigator]: Completed Cleaning up
+[bt_navigator-11] [INFO] [1795791672.809548715] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[bt_navigator-11] [INFO] [1795791672.810415234] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-11] [INFO] [1795791672.813132055] [bt_navigator]: Destroying
+[INFO] [planner_server-9]: process has finished cleanly [pid 77511]
+[INFO] [bt_navigator-11]: process has finished cleanly [pid 77515]

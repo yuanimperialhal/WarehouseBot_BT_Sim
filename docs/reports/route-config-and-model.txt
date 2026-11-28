@@ -1,0 +1,24 @@
+Internal ctest changing into directory: /tmp/bt_route_1e5qdnq1/build/warehouse_mission_manager
+Test project /tmp/bt_route_1e5qdnq1/build/warehouse_mission_manager
+    Start 1: unified_task_types
+1/9 Test #1: unified_task_types ....................................................   Passed    0.00 sec
+    Start 2: project_config_user_station_mapping_route_and_paths
+2/9 Test #2: project_config_user_station_mapping_route_and_paths ...................   Passed    0.21 sec
+    Start 3: project_config_duplicate_yaml_keys_rejected
+3/9 Test #3: project_config_duplicate_yaml_keys_rejected ...........................   Passed    0.22 sec
+    Start 4: project_config_invalid_station_names_and_empty_mapping_rejected
+4/9 Test #4: project_config_invalid_station_names_and_empty_mapping_rejected .......   Passed    0.23 sec
+    Start 5: project_config_non_numeric_non_finite_and_malformed_points_rejected
+5/9 Test #5: project_config_non_numeric_non_finite_and_malformed_points_rejected ...   Passed    0.23 sec
+    Start 6: project_config_route_validation_and_repeated_visits
+6/9 Test #6: project_config_route_validation_and_repeated_visits ...................   Passed    0.23 sec
+    Start 7: project_config_old_custom_config_remains_usable
+7/9 Test #7: project_config_old_custom_config_remains_usable .......................   Passed    0.20 sec
+    Start 8: project_config_scene_receives_the_same_station_coordinates
+8/9 Test #8: project_config_scene_receives_the_same_station_coordinates ............   Passed    0.24 sec
+    Start 9: project_config_marker_labels_and_positions_follow_parameters
+9/9 Test #9: project_config_marker_labels_and_positions_follow_parameters ..........   Passed    0.39 sec
+
+100% tests passed, 0 tests failed out of 9
+
+Total Test time (real) =   1.95 sec

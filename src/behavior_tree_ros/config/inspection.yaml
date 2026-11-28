@@ -1,0 +1,5 @@
+behavior_tree_runner:
+  ros__parameters:
+    navigation_action: /navigate_to_pose
+    use_sim_time: true
+    navigation_timeout: 75

@@ -1,0 +1,10 @@
+Starting >>> behavior_tree_ros
+[Processing: behavior_tree_ros]
+[Processing: behavior_tree_ros]
+Finished <<< behavior_tree_ros [1min 0s]
+Starting >>> warehouse_mission_manager
+[Processing: warehouse_mission_manager]
+[Processing: warehouse_mission_manager]
+Finished <<< warehouse_mission_manager [1min 0s]
+
+Summary: 2 packages finished [2min 0s]

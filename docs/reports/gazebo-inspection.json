@@ -1,0 +1,30 @@
+{
+  "status": "SUCCESS",
+  "seconds": 51.361,
+  "states": [
+    "RUNNING",
+    "SUCCESS"
+  ],
+  "photos": [
+    {
+      "path": "/tmp/behavior_tree_migration/data/photos/A/photo_1795791634932147575.jpg",
+      "shape": [
+        240,
+        320,
+        3
+      ]
+    },
+    {
+      "path": "/tmp/behavior_tree_migration/data/photos/B/photo_1795791652915556358.jpg",
+      "shape": [
+        240,
+        320,
+        3
+      ]
+    }
+  ],
+  "report": "/tmp/behavior_tree_migration/data/reports/mission_1795791669917129304.txt",
+  "yaml_navigation_timeout": 76,
+  "camera_frames": 259,
+  "launch_exit": 0
+}

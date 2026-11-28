@@ -1,0 +1,13 @@
+string task_id
+string pickup_station
+string dropoff_station
+# Empty means transport, preserving existing course clients.
+string task_type
+---
+string task_id
+string state
+string message
+---
+string task_id
+string state
+string step

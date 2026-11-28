@@ -1,0 +1,34 @@
+<root main_tree_to_execute="Transport">
+    <BehaviorTree ID="Transport">
+        <Sequence>
+            <SubTreePlus ID="ProtectedLeg" name="GoToPickup" home_x="{home_x}" home_y="{home_y}" is_home="false" x="{pickup_x}" y="{pickup_y}"/>
+            <SimLoad/>
+            <SubTreePlus ID="ProtectedLeg" name="GoToDropoff" home_x="{home_x}" home_y="{home_y}" is_home="false" x="{dropoff_x}" y="{dropoff_y}"/>
+            <SimUnload/>
+            <SubTreePlus ID="ProtectedLeg" name="ReturnHome" home_x="{home_x}" home_y="{home_y}" is_home="true" x="{home_x}" y="{home_y}"/>
+            <ReportDone/>        
+        </Sequence>
+    </BehaviorTree>
+
+    <BehaviorTree ID="ProtectedLeg">
+        <BatteryLeg is_home="{is_home}">
+            <SubTreePlus ID="NavigateLeg" x="{x}" y="{y}"/>
+            <SubTreePlus ID="NavigateLeg" x="{home_x}" y="{home_y}"/>
+        </BatteryLeg>
+    </BehaviorTree>
+
+    <BehaviorTree ID="NavigateLeg">
+        <Fallback>
+            <MoveRobot x="{x}" y="{y}" aborted="{retry}"/>
+            <BlackboardCheckBool value_A="{retry}" value_B="true" return_on_mismatch="FAILURE">
+                <Sequence>
+                    <ClaimRetry/>
+                    <MoveRobot x="{x}" y="{y}"/>
+                </Sequence>
+            </BlackboardCheckBool>
+        </Fallback>
+    </BehaviorTree>
+
+</root>
+
+

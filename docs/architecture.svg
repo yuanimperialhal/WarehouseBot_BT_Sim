@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" role="img" aria-labelledby="title desc" fill="#233f43">
+  <title id="title">Behavior Tree Project · 一个中心，两类任务</title>
+  <desc id="desc">ROS 2 Action 将搬运与巡检请求交给统一任务中心。TaskManager 管理校验、去重、FIFO 队列与账本；MissionExecutor 分发到复用 Stage 5 的搬运执行器与复用 Stage 3 的巡检执行器。两者共用 YAML 站点表、Nav2 与仿真资源。巡检路线由配置决定，例如 A、C、B；返航坐标独立配置，修改 YAML 后重启生效。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#65868a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="muted-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#9aa9a8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <style>
+      text { font-family: 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', monospace; }
+      .eyebrow { font-size: 15px; letter-spacing: 2.2px; fill: #6c8585; }
+      .small { font-size: 18px; fill: #6b8081; }
+      .body { font-size: 20px; fill: #526c70; }
+      .label { font-size: 24px; font-weight: 700; }
+      .connector { fill: none; stroke: #65868a; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+      .config-line { fill: none; stroke: #9aa9a8; stroke-width: 1.8; stroke-dasharray: 5 5; marker-end: url(#muted-arrow); }
+    </style>
+  </defs>
+
+  <rect width="1280" height="920" rx="24" fill="#f6f8f6"/>
+  <text x="48" y="41" class="eyebrow">BEHAVIOR TREE PROJECT / SYSTEM OVERVIEW</text>
+  <text x="48" y="92" font-size="37" font-weight="700">一个中心，两类任务</text>
+  <text x="1232" y="87" text-anchor="end" class="small">ROS 2 · BehaviorTree.CPP · Nav2</text>
+  <line x1="48" y1="115" x2="1232" y2="115" stroke="#dbe4df"/>
+
+  <!-- The public task interface. -->
+  <rect x="360" y="146" width="560" height="88" rx="16" fill="#ffffff" stroke="#d7e2dc"/>
+  <text x="640" y="181" text-anchor="middle" class="label">ROS 2 Action</text>
+  <text x="640" y="212" text-anchor="middle" font-size="20" class="mono">/transport_task</text>
+  <path d="M 640 234 V 270" class="connector"/>
+
+  <!-- Project configuration and persistent records flank the single center. -->
+  <rect x="48" y="278" width="266" height="180" rx="16" fill="#ffffff" stroke="#d7e2dc"/>
+  <rect x="69" y="298" width="29" height="29" rx="7" fill="#e9efea"/>
+  <path d="M 77 307 H 90 M 77 312 H 86 M 77 317 H 90" stroke="#64806c" stroke-width="2" stroke-linecap="round"/>
+  <text x="111" y="321" class="label">统一配置</text>
+  <text x="70" y="360" font-size="19" class="mono">project.yaml</text>
+  <text x="70" y="394" class="body">站点表 · 巡检路线</text>
+  <text x="70" y="427" class="body">返航点 · 运行参数</text>
+  <path d="M 314 367 H 354" class="config-line"/>
+
+  <rect x="360" y="278" width="560" height="180" rx="18" fill="#24494d"/>
+  <text x="640" y="316" text-anchor="middle" font-size="16" letter-spacing="2.8" fill="#b1d4c6">ONE TASK CENTER</text>
+  <text x="640" y="358" text-anchor="middle" font-size="29" font-weight="700" fill="#ffffff">TaskManager + MissionExecutor</text>
+  <text x="640" y="395" text-anchor="middle" font-size="20" fill="#d6e7df">校验 · 去重 · FIFO · 状态与结果</text>
+  <rect x="468" y="415" width="344" height="27" rx="13.5" fill="#3d6062"/>
+  <text x="640" y="435" text-anchor="middle" font-size="17" fill="#eef4ef">1 个活动任务 / 最多 5 个等待任务</text>
+
+  <rect x="966" y="278" width="266" height="180" rx="16" fill="#ffffff" stroke="#d7e2dc"/>
+  <rect x="988" y="298" width="29" height="29" rx="7" fill="#e9efea"/>
+  <path d="M 996 305 H 1009 V 321 H 996 Z M 999 310 H 1006 M 999 315 H 1006" stroke="#64806c" fill="none" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="1030" y="321" class="label">任务账本</text>
+  <text x="988" y="360" font-size="19" class="mono">data/tasks.txt</text>
+  <text x="988" y="394" class="body">两类任务 · 同一记录</text>
+  <text x="988" y="427" class="body">重启保留 · 中断核对</text>
+  <path d="M 920 367 H 960" class="connector"/>
+
+  <!-- The dispatcher owns both branches; only one runs at a time. -->
+  <path d="M 640 458 V 491 H 332 V 526" class="connector"/>
+  <path d="M 640 491 H 948 V 526" class="connector"/>
+  <rect x="496" y="477" width="288" height="28" rx="14" fill="#f6f8f6"/>
+  <text x="640" y="497" text-anchor="middle" font-size="17" fill="#5d7779">按订单 task_type 选择执行器</text>
+
+  <rect x="48" y="534" width="568" height="184" rx="18" fill="#edf3f6" stroke="#cfdee6"/>
+  <rect x="70" y="557" width="94" height="25" rx="6" fill="#dce8ee"/>
+  <text x="117" y="575" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1.2" fill="#476d82">STAGE 05</text>
+  <text x="70" y="621" class="label">仓库搬运</text>
+  <text x="590" y="619" text-anchor="end" class="mono" font-size="18" fill="#607b8a">transport</text>
+  <text x="70" y="657" class="body">取货 → 装载 → 送货 → 卸载 → 返航</text>
+  <text x="70" y="692" class="small">不同取送站 · 有限重试 · 低电量 · 暂停继续</text>
+
+  <rect x="664" y="534" width="568" height="184" rx="18" fill="#f7f1e8" stroke="#e7dccb"/>
+  <rect x="686" y="557" width="94" height="25" rx="6" fill="#eee2cf"/>
+  <text x="733" y="575" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1.2" fill="#93704c">STAGE 03</text>
+  <text x="686" y="621" class="label">巡检拍照</text>
+  <text x="1206" y="619" text-anchor="end" class="mono" font-size="18" fill="#927755">inspection</text>
+  <text x="686" y="657" class="body">A → C → B 逐站导航拍照 → 返航</text>
+  <text x="686" y="692" class="small">配置访问顺序 · 保存照片与巡检报告</text>
+
+  <!-- Existing navigation and simulated devices remain shared resources. -->
+  <path d="M 332 718 V 752" class="connector"/>
+  <path d="M 948 718 V 752" class="connector"/>
+  <rect x="48" y="760" width="1184" height="82" rx="16" fill="#ffffff" stroke="#d7e2dc"/>
+  <text x="72" y="795" font-size="21" font-weight="700">共享执行环境</text>
+  <text x="72" y="823" class="small">复用课程资源</text>
+  <line x1="250" y1="780" x2="250" y2="822" stroke="#dce5de"/>
+  <text x="280" y="809" class="body">Nav2 导航</text>
+  <text x="492" y="809" class="body">Gazebo 与相机</text>
+  <text x="798" y="809" class="body">模拟电量、装卸与充电</text>
+
+  <text x="640" y="888" text-anchor="middle" font-size="19" fill="#667e77">共用作业站点表 · 返航坐标独立配置 · 修改 YAML 后重启生效</text>
+</svg>

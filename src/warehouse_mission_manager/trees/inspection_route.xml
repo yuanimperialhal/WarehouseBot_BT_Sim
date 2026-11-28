@@ -1,0 +1,32 @@
+<root main_tree_to_execute="InspectionRoute">
+    <BehaviorTree ID="InspectionRoute">
+        <ReactiveSequence>
+            <CheckBattery/>
+            <Sequence>
+                <CheckStation/>
+                <ForEachInspectionPoint>
+                    <TraceTask name="InspectionPoint">
+                        <SubTreePlus ID="InspectPoint" x="{point_x}" y="{point_y}"
+                            folder="{point_photo_directory}" home_x="{home_x}" home_y="{home_y}"
+                            photo="{point_photo}"/>
+                    </TraceTask>
+                </ForEachInspectionPoint>
+                <MoveRobot name="ReturnHome" x="{home_x}" y="{home_y}"/>
+            </Sequence>
+        </ReactiveSequence>
+    </BehaviorTree>
+
+    <!-- The original InspectPoint business steps and failure handling. -->
+    <BehaviorTree ID="InspectPoint">
+        <Sequence>
+            <MoveRobot name="GoInspectionPoint" x="{x}" y="{y}"/>
+            <Fallback>
+                <TakePhoto folder="{folder}" photo_path="{photo}"/>
+                <Sequence>
+                    <MoveRobot name="ReturnAfterPhotoFailure" x="{home_x}" y="{home_y}"/>
+                    <AlwaysFailure/>
+                </Sequence>
+            </Fallback>
+        </Sequence>
+    </BehaviorTree>
+</root>

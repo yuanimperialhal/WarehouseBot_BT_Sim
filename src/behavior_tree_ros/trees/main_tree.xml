@@ -1,0 +1,32 @@
+<root main_tree_to_execute="MainTree">
+    <BehaviorTree ID="MainTree">
+        <ReactiveSequence>
+            <CheckBattery/>
+            <Sequence>
+                <CheckStation/>
+                <TraceTask name="A">
+                    <SubTreePlus ID="InspectPoint" x="{station_a_x}" y="{station_a_y}" folder="{photo_a_directory}" home_x="{home_x}" home_y="{home_y}" photo="{photo_A}"/>
+                </TraceTask>
+
+                <TraceTask name="B">
+                    <SubTreePlus ID="InspectPoint" x="{station_b_x}" y="{station_b_y}" folder="{photo_b_directory}" home_x="{home_x}" home_y="{home_y}" photo="{photo_B}"/>
+                </TraceTask>
+                
+                <MoveRobot name="ReturnHome" x="{home_x}" y="{home_y}"/>
+            </Sequence>
+        </ReactiveSequence>
+    </BehaviorTree>
+
+    <BehaviorTree ID="InspectPoint">
+        <Sequence>
+            <MoveRobot name="GoInspectionPoint" x="{x}" y="{y}"/>
+            <Fallback>
+                <TakePhoto folder="{folder}" photo_path="{photo}"/>
+                <Sequence>
+                    <MoveRobot name="ReturnAfterPhotoFailure" x="{home_x}" y="{home_y}"/>
+                    <AlwaysFailure/>
+                </Sequence>
+            </Fallback>
+        </Sequence>
+    </BehaviorTree>
+</root>

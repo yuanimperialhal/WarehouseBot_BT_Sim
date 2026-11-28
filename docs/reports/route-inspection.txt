@@ -1,0 +1,8 @@
+Tree status: SUCCESS
+Task ID: inspection-demo
+A photo: /tmp/bt_route_gazebo_verify/photos/A/photo_1795840312521012295.jpg
+B photo: /tmp/bt_route_gazebo_verify/photos/B/photo_1795840345519401824.jpg
+Visit count: 3
+Visit 1 A photo: /tmp/bt_route_gazebo_verify/photos/A/photo_1795840312521012295.jpg
+Visit 2 C photo: /tmp/bt_route_gazebo_verify/photos/C/photo_1795840327519162740.jpg
+Visit 3 B photo: /tmp/bt_route_gazebo_verify/photos/B/photo_1795840345519401824.jpg

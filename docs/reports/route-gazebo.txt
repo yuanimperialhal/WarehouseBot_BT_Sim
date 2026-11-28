@@ -1,0 +1,8 @@
+[transport_server-17] [INFO] [1795840298.019263197] [transport_server]: [inspection-demo] INSPECTION VISIT index=0 station=A
+[transport_server-17] [INFO] [1795840313.019079283] [transport_server]: [inspection-demo] INSPECTION VISIT index=1 station=C
+[transport_server-17] [INFO] [1795840328.019081098] [transport_server]: [inspection-demo] INSPECTION VISIT index=2 station=B
+[transport_server-17] [INFO] [1795840357.019222877] [transport_server]: [inspection-demo] Inspection finished: SUCCESS, elapsed=60.00 s
+[transport_server-17] [INFO] [1795840357.019450210] [transport_server]: FINISHED inspection-demo SUCCEEDED RETURN_HOME report="/tmp/bt_route_gazebo_verify/reports/mission_1795840357019073626.txt" photo_A="/tmp/bt_route_gazebo_verify/photos/A/photo_1795840312521012295.jpg" photo_B="/tmp/bt_route_gazebo_verify/photos/B/photo_1795840345519401824.jpg" error="" route="A,C,B" photo_count=3 photo_0="/tmp/bt_route_gazebo_verify/photos/A/photo_1795840312521012295.jpg" photo_1="/tmp/bt_route_gazebo_verify/photos/C/photo_1795840327519162740.jpg" photo_2="/tmp/bt_route_gazebo_verify/photos/B/photo_1795840345519401824.jpg"
+[transport_server-17] [INFO] [1795840373.518982336] [transport_server]: [transport-demo] SIM LOAD at C
+[transport_server-17] [INFO] [1795840390.018900174] [transport_server]: [transport-demo] SIM UNLOAD at A
+[transport_server-17] [INFO] [1795840413.019139879] [transport_server]: FINISHED transport-demo SUCCEEDED RETURN_HOME delivered=true

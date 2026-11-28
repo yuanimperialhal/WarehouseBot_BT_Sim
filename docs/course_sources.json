@@ -1,0 +1,394 @@
+[
+  {
+    "source": "stages/03_ros2_integration/src/.gitkeep",
+    "destination": "src/behavior_tree_ros/.gitkeep",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "unchanged": true,
+    "migrated_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/CMakeLists.txt",
+    "destination": "src/behavior_tree_ros/CMakeLists.txt",
+    "sha256": "ae3de98a518710d86ebecce915c0bcd86d52bc5943dcf8751028d6dee0fb3172",
+    "unchanged": false,
+    "migrated_sha256": "bfcc5ff28fe4c4d1037ce0016fe5162bdcf6f6ea84e693c5dd7b05ab9b7f52be"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/check_station.cpp",
+    "destination": "src/behavior_tree_ros/src/check_station.cpp",
+    "sha256": "6a8f89a811c2a571d1ecff19b5f7d5d1e1b4ef7d0d41a797696bed88a6be2ec1",
+    "unchanged": true,
+    "migrated_sha256": "6a8f89a811c2a571d1ecff19b5f7d5d1e1b4ef7d0d41a797696bed88a6be2ec1"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/check_station.hpp",
+    "destination": "src/behavior_tree_ros/include/behavior_tree_ros/check_station.hpp",
+    "sha256": "278664936de9264ee99e9e2b7f3a27825b0311bd42191b3c5d122d2502898fc8",
+    "unchanged": true,
+    "migrated_sha256": "278664936de9264ee99e9e2b7f3a27825b0311bd42191b3c5d122d2502898fc8"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/config/fastdds_scene.xml",
+    "destination": "src/behavior_tree_ros/config/fastdds_scene.xml",
+    "sha256": "181f55311cad29782b92eaa05541e5a676e9112403a7cf936a62c6e1953bfdfd",
+    "unchanged": true,
+    "migrated_sha256": "181f55311cad29782b92eaa05541e5a676e9112403a7cf936a62c6e1953bfdfd"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/config/inspection.yaml",
+    "destination": "src/behavior_tree_ros/config/inspection.yaml",
+    "sha256": "82046f7af4f6aa5499457d4ddcf9972768b336f49f24e8e12671fa4d7edac81e",
+    "unchanged": true,
+    "migrated_sha256": "82046f7af4f6aa5499457d4ddcf9972768b336f49f24e8e12671fa4d7edac81e"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/config/nav2_lesson.yaml",
+    "destination": "src/behavior_tree_ros/config/nav2_lesson.yaml",
+    "sha256": "404162ce7cbcafd426d20ba46af2cc095ee8ff464760b5c87803d2e5007b2c7f",
+    "unchanged": true,
+    "migrated_sha256": "404162ce7cbcafd426d20ba46af2cc095ee8ff464760b5c87803d2e5007b2c7f"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/config/nav2_scene.rviz",
+    "destination": "src/behavior_tree_ros/config/nav2_scene.rviz",
+    "sha256": "f097474aafb08c155e385a8eec82f68a0355f714438b816a6bba06a951d68bc9",
+    "unchanged": true,
+    "migrated_sha256": "f097474aafb08c155e385a8eec82f68a0355f714438b816a6bba06a951d68bc9"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/executor_lab.cpp",
+    "destination": "src/behavior_tree_ros/src/executor_lab.cpp",
+    "sha256": "72f7147ddf1e60bb2ea9ae12dfe3d6a758e470c7df94bd228886f4895e3486db",
+    "unchanged": true,
+    "migrated_sha256": "72f7147ddf1e60bb2ea9ae12dfe3d6a758e470c7df94bd228886f4895e3486db"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/launch/inspection_system.launch.py",
+    "destination": "src/behavior_tree_ros/launch/inspection_system.launch.py",
+    "sha256": "98f6f647fad231145c611da997de32deddad881794393fb1db34c1816a51c6db",
+    "unchanged": true,
+    "migrated_sha256": "98f6f647fad231145c611da997de32deddad881794393fb1db34c1816a51c6db"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/launch/nav2_lesson.launch.py",
+    "destination": "src/behavior_tree_ros/launch/nav2_lesson.launch.py",
+    "sha256": "5a81cf952b3b120241d0a3e1f51ed953924a79998025c3e00871760954e5e0c2",
+    "unchanged": false,
+    "migrated_sha256": "b32b9342f9c103b3d5ee9ba51c6c06d0ed7e410493142b6984962771cbb59a22"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/launch/warehouse_scene.launch.py",
+    "destination": "src/behavior_tree_ros/launch/warehouse_scene.launch.py",
+    "sha256": "e18bec701247d192094a3e4f19c6780c3e14b9b03284cd7fd99d8bc4a6765d6e",
+    "unchanged": false,
+    "migrated_sha256": "ec24a6b994b1c1e6e440fc06bc1121e18f8425de7251da5ba149a44f63d5cf16"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/main.cpp",
+    "destination": "src/behavior_tree_ros/src/main.cpp",
+    "sha256": "d46a1e2d45449d98774abb79e9570f8989f1a5a8b9b7051bbf5be721fe05ba0f",
+    "unchanged": false,
+    "migrated_sha256": "ddc85baed266ead8191976f1e44474447cf8f3e2cd8a956b7e91fb4b1304047d"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/main_tree.xml",
+    "destination": "src/behavior_tree_ros/trees/main_tree.xml",
+    "sha256": "e5195edf8f5096fecc790e3445bf978450f78f1a12e19655e4e5eed5a03e7801",
+    "unchanged": false,
+    "migrated_sha256": "3082b95fc2b42356f049dcb3db01481070c357e6c520f2c24e91d52e7de61348"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/mission_report.cpp",
+    "destination": "src/behavior_tree_ros/src/mission_report.cpp",
+    "sha256": "679b08fd36c2d93f681f1849bb380df537a79e70531e51222414ce76a3d15160",
+    "unchanged": false,
+    "migrated_sha256": "8a355128a2476a27c2742fcbb0f94de9b67fef4233adcb8d0de6f66e55f38606"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/mission_report.hpp",
+    "destination": "src/behavior_tree_ros/include/behavior_tree_ros/mission_report.hpp",
+    "sha256": "22b6aa32c060450df84da4feb5101823f9a002f4603be5f2215b29367c1b3dc0",
+    "unchanged": false,
+    "migrated_sha256": "54d8d796bbb5bb573ca54d4953712f6e9e1fd457ecb4a6afe79c3ccfae55d42c"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/move_robot.cpp",
+    "destination": "src/behavior_tree_ros/src/move_robot.cpp",
+    "sha256": "4fe8761828cb39be884ab3ed53bd108d8004f0317e22cbaa2fc40ecf04d20d1c",
+    "unchanged": true,
+    "migrated_sha256": "4fe8761828cb39be884ab3ed53bd108d8004f0317e22cbaa2fc40ecf04d20d1c"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/move_robot.hpp",
+    "destination": "src/behavior_tree_ros/include/behavior_tree_ros/move_robot.hpp",
+    "sha256": "22d492b6c287fb2f9773da2ed8b1305bb4705becdb482f5580145a62581016be",
+    "unchanged": true,
+    "migrated_sha256": "22d492b6c287fb2f9773da2ed8b1305bb4705becdb482f5580145a62581016be"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/package.xml",
+    "destination": "src/behavior_tree_ros/package.xml",
+    "sha256": "5c9df7fd5527fa0effbeb90f47e4e1e4c8462808c904c7f7bb19cde0f241834d",
+    "unchanged": true,
+    "migrated_sha256": "5c9df7fd5527fa0effbeb90f47e4e1e4c8462808c904c7f7bb19cde0f241834d"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/take_photo.cpp",
+    "destination": "src/behavior_tree_ros/src/take_photo.cpp",
+    "sha256": "d4995aad6cbdc8232aa54a1d88651cefd598667b5ab9c08ce878d2413a95b866",
+    "unchanged": true,
+    "migrated_sha256": "d4995aad6cbdc8232aa54a1d88651cefd598667b5ab9c08ce878d2413a95b866"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/take_photo.hpp",
+    "destination": "src/behavior_tree_ros/include/behavior_tree_ros/take_photo.hpp",
+    "sha256": "4832fb3d514addde8d1413d1c854574a3119209501733cd2bea7fcd3b0153bcb",
+    "unchanged": true,
+    "migrated_sha256": "4832fb3d514addde8d1413d1c854574a3119209501733cd2bea7fcd3b0153bcb"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/bt_scene_observer.py",
+    "destination": "src/behavior_tree_ros/tests/bt_scene_observer.py",
+    "sha256": "a94d0247c03d91ad917a1393c847a34f1a36846d8ce338917ac8467111ddd1ef",
+    "unchanged": false,
+    "migrated_sha256": "0e85cfcb3b8c0a8427797e6f0aba12a4e3f05d13c919fad04c87779fda1906a8"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/mock_navigation.py",
+    "destination": "src/behavior_tree_ros/tests/mock_navigation.py",
+    "sha256": "2d05decd5a11c9b6e130745a6a4c37760ba7915eab2c8852628276ab4368b590",
+    "unchanged": true,
+    "migrated_sha256": "2d05decd5a11c9b6e130745a6a4c37760ba7915eab2c8852628276ab4368b590"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/mock_station.py",
+    "destination": "src/behavior_tree_ros/tests/mock_station.py",
+    "sha256": "64a3ebc45d328a41c469ad825e82d03b656dc0ab1c2be7d71feec3e5a38b18e3",
+    "unchanged": true,
+    "migrated_sha256": "64a3ebc45d328a41c469ad825e82d03b656dc0ab1c2be7d71feec3e5a38b18e3"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/scene_control.py",
+    "destination": "src/behavior_tree_ros/tests/scene_control.py",
+    "sha256": "f062eb26b7f56ee999dd61cc9972f23e97ce40dbae060e7e5f68e73598419636",
+    "unchanged": true,
+    "migrated_sha256": "f062eb26b7f56ee999dd61cc9972f23e97ce40dbae060e7e5f68e73598419636"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/scene_state.py",
+    "destination": "src/behavior_tree_ros/tests/scene_state.py",
+    "sha256": "00247304fc31f5a80f1f8f60d6849904e12cb27c6c89154eb0d199cd0199cef6",
+    "unchanged": false,
+    "migrated_sha256": "0c64b794923ae708c460c4bb1250e5b7695c553afb7cc638054274bb3b277303"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_executor_lab.py",
+    "destination": "src/behavior_tree_ros/tests/test_executor_lab.py",
+    "sha256": "92d96f6423fcb0caf60346296db27ca427162612790d2b371d6839ed4c6adedd",
+    "unchanged": true,
+    "migrated_sha256": "92d96f6423fcb0caf60346296db27ca427162612790d2b371d6839ed4c6adedd"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_inspection_launch.py",
+    "destination": "src/behavior_tree_ros/tests/test_inspection_launch.py",
+    "sha256": "94d8f5e142179d109bb519d997d35d8f799c448068ba169484d84653974d31f3",
+    "unchanged": false,
+    "migrated_sha256": "6a11922b127bce17a1ca49167182560c70391ab19175bd8c6c4ee0e305cf6f92"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_mock_navigation.py",
+    "destination": "src/behavior_tree_ros/tests/test_mock_navigation.py",
+    "sha256": "28b8d29d35c6182ee186b9b577640b78dab8a5edfbcf5e3af76e540f5b6e3f48",
+    "unchanged": true,
+    "migrated_sha256": "28b8d29d35c6182ee186b9b577640b78dab8a5edfbcf5e3af76e540f5b6e3f48"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_nav2_environment.py",
+    "destination": "src/behavior_tree_ros/tests/test_nav2_environment.py",
+    "sha256": "08626eaf6a9e281d0cd9e631be63c101d180abe6f2bcd383b0789e05d85a9a9a",
+    "unchanged": true,
+    "migrated_sha256": "08626eaf6a9e281d0cd9e631be63c101d180abe6f2bcd383b0789e05d85a9a9a"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_ros_action.py",
+    "destination": "src/behavior_tree_ros/tests/test_ros_action.py",
+    "sha256": "1d5fb5cf85214f5f64310475aba0f1aebaed361a24583a9e6e9293f14fdf78e6",
+    "unchanged": true,
+    "migrated_sha256": "1d5fb5cf85214f5f64310475aba0f1aebaed361a24583a9e6e9293f14fdf78e6"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_ros_cancel.py",
+    "destination": "src/behavior_tree_ros/tests/test_ros_cancel.py",
+    "sha256": "c32c8fbbc925437aa66dd360fc9df13f266c7fab277940982618deeff40e8a77",
+    "unchanged": true,
+    "migrated_sha256": "c32c8fbbc925437aa66dd360fc9df13f266c7fab277940982618deeff40e8a77"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_ros_round_trip.py",
+    "destination": "src/behavior_tree_ros/tests/test_ros_round_trip.py",
+    "sha256": "0ebffcf7fd56d2acb260c1e326605b556591eb6978ae5655377dfb28e8a1f8c2",
+    "unchanged": true,
+    "migrated_sha256": "0ebffcf7fd56d2acb260c1e326605b556591eb6978ae5655377dfb28e8a1f8c2"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_ros_service.py",
+    "destination": "src/behavior_tree_ros/tests/test_ros_service.py",
+    "sha256": "6b1345f2450cec58f3823a46d3b93c64a87f77418430933e8ea829689df60ea1",
+    "unchanged": true,
+    "migrated_sha256": "6b1345f2450cec58f3823a46d3b93c64a87f77418430933e8ea829689df60ea1"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_ros_timer.py",
+    "destination": "src/behavior_tree_ros/tests/test_ros_timer.py",
+    "sha256": "fe786779d71662826679ff26b0fda9366db86f7ad0c162b1d097788910047fe8",
+    "unchanged": true,
+    "migrated_sha256": "fe786779d71662826679ff26b0fda9366db86f7ad0c162b1d097788910047fe8"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_scene_control.py",
+    "destination": "src/behavior_tree_ros/tests/test_scene_control.py",
+    "sha256": "7a65e6b598ab9997c37ba26c0952cf948d6195a2a7d11fb32f2707ff4c7b990e",
+    "unchanged": true,
+    "migrated_sha256": "7a65e6b598ab9997c37ba26c0952cf948d6195a2a7d11fb32f2707ff4c7b990e"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_scene_live.py",
+    "destination": "src/behavior_tree_ros/tests/test_scene_live.py",
+    "sha256": "b1f7b40de74579b5e08b51241b438162f0d2da1e3ecacee078a6ea772e66215c",
+    "unchanged": true,
+    "migrated_sha256": "b1f7b40de74579b5e08b51241b438162f0d2da1e3ecacee078a6ea772e66215c"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_scene_state.py",
+    "destination": "src/behavior_tree_ros/tests/test_scene_state.py",
+    "sha256": "e92d7a7bc0b10b71c68ade2386e1fff7b10b3b2c59e932cb1acee0fcc52d37d1",
+    "unchanged": false,
+    "migrated_sha256": "07a75e88b7e001b7483ad7cff8ebababf0533c5d9582d20a32083c5f87cc7224"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_take_photo.cpp",
+    "destination": "src/behavior_tree_ros/tests/test_take_photo.cpp",
+    "sha256": "90b94e0283d614aba9b4c60d9c10e879faf3e1121e32093cce55bc7197727e70",
+    "unchanged": true,
+    "migrated_sha256": "90b94e0283d614aba9b4c60d9c10e879faf3e1121e32093cce55bc7197727e70"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/test_trace_task.cpp",
+    "destination": "src/behavior_tree_ros/tests/test_trace_task.cpp",
+    "sha256": "5afe94fca526c6685d34b954f30002a6e9b6d363f0a734ea0f2a854f730ab5ef",
+    "unchanged": true,
+    "migrated_sha256": "5afe94fca526c6685d34b954f30002a6e9b6d363f0a734ea0f2a854f730ab5ef"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/tests/trace_task/CMakeLists.txt",
+    "destination": "src/behavior_tree_ros/tests/trace_task/CMakeLists.txt",
+    "sha256": "3321316c86a3f92033f0d7caf19aa691a8a743b9b9d333d25c831677440ce26e",
+    "unchanged": false,
+    "migrated_sha256": "77b637cbe2fa56eab5e4b65ed03f34e4182709c1b5012219fabae878624fa62e"
+  },
+  {
+    "source": "stages/03_ros2_integration/src/trace_task.hpp",
+    "destination": "src/behavior_tree_ros/include/behavior_tree_ros/trace_task.hpp",
+    "sha256": "3bfd643c51512c0bbac7a676c8336ddc2b84901759bcf0236e1453cc491ed7e5",
+    "unchanged": true,
+    "migrated_sha256": "3bfd643c51512c0bbac7a676c8336ddc2b84901759bcf0236e1453cc491ed7e5"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/CMakeLists.txt",
+    "destination": "src/warehouse_mission_manager/CMakeLists.txt",
+    "sha256": "85853ed89498af2083c57c1015e693f25a4004bbb15cc61525389f7e2c9115f3",
+    "unchanged": false,
+    "migrated_sha256": "2998791c8345254e754255aa113f88840f1e50ae841cb080e5f97c7c4f47c82e"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/action/Transport.action",
+    "destination": "src/warehouse_mission_manager/action/Transport.action",
+    "sha256": "27ce576c408601dc4561a6a5c9bdc0f687ec957dddbe1c464587b2d2fbf11d0e",
+    "unchanged": false,
+    "migrated_sha256": "5cd7229c14038b4bac6f759d223fbda1509d7fbded7fe1152df748f7804915dd"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/include/warehouse_mission_manager/battery_leg.hpp",
+    "destination": "src/warehouse_mission_manager/include/warehouse_mission_manager/battery_leg.hpp",
+    "sha256": "b8ffce475812e51dca4a52540fe1d958ccbeb8a73ffb015233063203e2b932a0",
+    "unchanged": true,
+    "migrated_sha256": "b8ffce475812e51dca4a52540fe1d958ccbeb8a73ffb015233063203e2b932a0"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/include/warehouse_mission_manager/task_manager.hpp",
+    "destination": "src/warehouse_mission_manager/include/warehouse_mission_manager/task_manager.hpp",
+    "sha256": "8b46ba3aeea9faa5e14bb6754d6bc662cbfc3795c89b33b56e1dc07e4a8b796d",
+    "unchanged": false,
+    "migrated_sha256": "4185ba299105f77854c8c8e5bb29f1f52a5da4b1e83a9a7591617e04a56b6d24"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/include/warehouse_mission_manager/transport_executor.hpp",
+    "destination": "src/warehouse_mission_manager/include/warehouse_mission_manager/transport_executor.hpp",
+    "sha256": "2a37499a8366c96a6748842031201aa4638b0c88978b9f8f3f8ddd64161600f1",
+    "unchanged": false,
+    "migrated_sha256": "70fd196283cd37d636f6d9cce2ed0ef19ab101f2ed71310107be7410dac76325"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/package.xml",
+    "destination": "src/warehouse_mission_manager/package.xml",
+    "sha256": "c2c015079323d033a47dcdc563792900ccff33b96f005d1e3f8ad88896ce7fe4",
+    "unchanged": false,
+    "migrated_sha256": "e760d1bdd4e6cd67f5e9a40cfd24dc73c13c3e6f9c303d718b9c6add79a9388a"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/src/main.cpp",
+    "destination": "src/warehouse_mission_manager/src/main.cpp",
+    "sha256": "14544fcbd0d89ee52a8bfbd545d7d192fd5512e1b5b73b918b5bed667fe1be3a",
+    "unchanged": true,
+    "migrated_sha256": "14544fcbd0d89ee52a8bfbd545d7d192fd5512e1b5b73b918b5bed667fe1be3a"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/src/transport_server.cpp",
+    "destination": "src/warehouse_mission_manager/src/transport_server.cpp",
+    "sha256": "677933f6f0e4c60c3d8aa0f7bb86841eb5379ffdbf025ac3ac2a8dc863bb6fb0",
+    "unchanged": false,
+    "migrated_sha256": "e52e78cb0e57e348d5ed572c58374fdb53d9c602db73d0f81b915385efad1e5b"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/srv/SetTransportPaused.srv",
+    "destination": "src/warehouse_mission_manager/srv/SetTransportPaused.srv",
+    "sha256": "cbb0de80678e6916a2ff59ed9df7ca624e6d61dd1b74aa3ebcc0603fb509c485",
+    "unchanged": true,
+    "migrated_sha256": "cbb0de80678e6916a2ff59ed9df7ca624e6d61dd1b74aa3ebcc0603fb509c485"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/tests/test_lesson34_action.py",
+    "destination": "src/warehouse_mission_manager/tests/test_lesson34_action.py",
+    "sha256": "68e8e296733680bfc66b41ac63598bbff2a4580f1857fc17c8aac8ea142b4eee",
+    "unchanged": true,
+    "migrated_sha256": "68e8e296733680bfc66b41ac63598bbff2a4580f1857fc17c8aac8ea142b4eee"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/tests/test_lesson36_charge.py",
+    "destination": "src/warehouse_mission_manager/tests/test_lesson36_charge.py",
+    "sha256": "5c62dc0a4c8b8ac4a347d2a3c8e249290341268c7a5d9cf13d6c64b7c4a565c4",
+    "unchanged": true,
+    "migrated_sha256": "5c62dc0a4c8b8ac4a347d2a3c8e249290341268c7a5d9cf13d6c64b7c4a565c4"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/tests/test_lesson36_recovery.py",
+    "destination": "src/warehouse_mission_manager/tests/test_lesson36_recovery.py",
+    "sha256": "3cc3848c4b5974933e6d5b123ba1b0cdaffbcdf2084cba9e4eef8e9191680674",
+    "unchanged": true,
+    "migrated_sha256": "3cc3848c4b5974933e6d5b123ba1b0cdaffbcdf2084cba9e4eef8e9191680674"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/tests/test_lesson37_pause.py",
+    "destination": "src/warehouse_mission_manager/tests/test_lesson37_pause.py",
+    "sha256": "ac0530fedf7826bf748bca8003145740149a8c23d29b92f9ec363e7681737a3f",
+    "unchanged": true,
+    "migrated_sha256": "ac0530fedf7826bf748bca8003145740149a8c23d29b92f9ec363e7681737a3f"
+  },
+  {
+    "source": "stages/05_enterprise_project/src/warehouse_mission_manager/trees/transport_tree.xml",
+    "destination": "src/warehouse_mission_manager/trees/transport_tree.xml",
+    "sha256": "10d4753083739c2af4a20af6d962e2618d8de12c2df1436b032fadf16d053e45",
+    "unchanged": false,
+    "migrated_sha256": "3c29f60331efd87b5a9152fc7f78aa82c171f759bf9eec907e168d6b237076bc"
+  }
+]
