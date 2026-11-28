@@ -1,12 +1,31 @@
 <div align="center">
 
+<img src="docs/warehouse-cover.png" width="100%" alt="TurtleBot3 Waffle 小车封面插画，右侧是基于仿真地图绘制的 A、C、B 巡检路线" />
+
 # Behavior Tree Project
 
-**仓库小车任务中心**
+**基于 ROS 2 与行为树的仓库小车任务中心**
 
-给同一台小车下搬运单和巡检单。任务中心安排执行顺序，每次巡检都能按任务号找到到站照片和报告。
+一台小车按单搬运货物，也能沿指定路线逐站拍照。任务完成后，可按任务号查回照片和巡检报告。
 
-`C++17` · `ROS 2 Humble` · `BehaviorTree.CPP 3.8` · `Nav2` · `Gazebo`
+**技术栈**
+
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-17-3674A5?style=for-the-badge" alt="C++17" />
+  <img src="https://img.shields.io/badge/ROS_2-Humble-3A547C?style=for-the-badge" alt="ROS 2 Humble" />
+  <img src="https://img.shields.io/badge/BehaviorTree.CPP-3.8-6556A5?style=for-the-badge" alt="BehaviorTree.CPP 3.8" />
+  <img src="https://img.shields.io/badge/%E5%AF%BC%E8%88%AA-Nav2-186B74?style=for-the-badge" alt="Nav2 导航" />
+  <img src="https://img.shields.io/badge/%E4%BB%BF%E7%9C%9F-Gazebo_Classic-9B6225?style=for-the-badge" alt="Gazebo Classic 仿真" />
+</p>
+
+**项目技能**
+
+<p>
+  <a href="src/warehouse_mission_manager/include/warehouse_mission_manager/task_manager.hpp"><img src="https://img.shields.io/badge/%E4%BB%BB%E5%8A%A1%E8%B0%83%E5%BA%A6-FIFO_%E9%98%9F%E5%88%97-44678E?style=flat-square" alt="任务调度 · FIFO 队列" /></a>
+  <a href="src/warehouse_mission_manager/include/warehouse_mission_manager/mission_executor.hpp"><img src="https://img.shields.io/badge/%E8%A1%8C%E4%B8%BA%E6%A0%91-%E4%BB%BB%E5%8A%A1%E5%88%86%E6%B4%BE-6556A5?style=flat-square" alt="行为树 · 任务分派" /></a>
+  <a href="src/warehouse_mission_manager/trees/inspection_route.xml"><img src="https://img.shields.io/badge/%E7%9B%B8%E6%9C%BA%E5%B7%A1%E6%A3%80-%E5%88%B0%E7%AB%99%E6%8B%8D%E7%85%A7-286E6E?style=flat-square" alt="相机巡检 · 到站拍照" /></a>
+  <a href="docs/ARCHITECTURE.md#执行边界与状态"><img src="https://img.shields.io/badge/%E4%BB%BB%E5%8A%A1%E6%81%A2%E5%A4%8D-%E6%8C%81%E4%B9%85%E5%8C%96%E8%B4%A6%E6%9C%AC-526AA0?style=flat-square" alt="任务恢复 · 持久化账本" /></a>
+</p>
 
 [快速开始](#快速开始) · [提交任务](#提交任务) · [配置站点与路线](#配置站点与路线) · [架构说明](docs/ARCHITECTURE.md) · [验证记录](docs/VALIDATION.md)
 
