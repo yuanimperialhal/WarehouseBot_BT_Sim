@@ -2,14 +2,12 @@
 
 <img src="docs/warehouse-cover.png" width="100%" alt="TurtleBot3 Waffle 小车封面插画，右侧是基于仿真地图绘制的 A、C、B 巡检路线" />
 
-# Behavior Tree Project
+# 基于 ROS 2 与行为树的仓库小车任务中心
 
-**基于 ROS 2 与行为树的仓库小车任务中心**
+</div>
 
-一台小车按单搬运货物，也能沿指定路线逐站拍照。任务完成后，可按任务号查回照片和巡检报告。
-
-**技术栈**
-
+**技术栈:**
+<div align="center">
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-17-3674A5?style=for-the-badge" alt="C++17" />
   <img src="https://img.shields.io/badge/ROS_2-Humble-3A547C?style=for-the-badge" alt="ROS 2 Humble" />
@@ -17,9 +15,10 @@
   <img src="https://img.shields.io/badge/%E5%AF%BC%E8%88%AA-Nav2-186B74?style=for-the-badge" alt="Nav2 导航" />
   <img src="https://img.shields.io/badge/%E4%BB%BF%E7%9C%9F-Gazebo_Classic-9B6225?style=for-the-badge" alt="Gazebo Classic 仿真" />
 </p>
+</div>
 
-**项目技能**
-
+**项目技能:**
+<div align="center">
 <p>
   <a href="src/warehouse_mission_manager/include/warehouse_mission_manager/task_manager.hpp"><img src="https://img.shields.io/badge/%E4%BB%BB%E5%8A%A1%E8%B0%83%E5%BA%A6-FIFO_%E9%98%9F%E5%88%97-44678E?style=flat-square" alt="任务调度 · FIFO 队列" /></a>
   <a href="src/warehouse_mission_manager/include/warehouse_mission_manager/mission_executor.hpp"><img src="https://img.shields.io/badge/%E8%A1%8C%E4%B8%BA%E6%A0%91-%E4%BB%BB%E5%8A%A1%E5%88%86%E6%B4%BE-6556A5?style=flat-square" alt="行为树 · 任务分派" /></a>
@@ -28,14 +27,13 @@
 </p>
 
 [快速开始](#快速开始) · [提交任务](#提交任务) · [配置站点与路线](#配置站点与路线) · [架构说明](docs/ARCHITECTURE.md) · [验证记录](docs/VALIDATION.md)
-
 </div>
 
+项目为一台小车按单搬运货物，也能沿指定路线逐站拍照。任务完成后，可按任务号查回照片和巡检报告。
+启动一次，通过每张订单的 `task_type` 选择搬运或巡检；两类任务共用输入校验、任务号去重、FIFO 队列与持久化账本，同一时间执行一张任务。
+点位坐标集中维护，搬运从点位表选择取送位置，巡检按配置路线逐站拍照。修改 YAML 后重新启动，即可使用新的站点和路线。
+
 ![统一任务中心架构：搬运与巡检共用队列、站点配置和任务账本](docs/architecture.png)
-
-项目将课程 Stage 5 的任务管理与仓库搬运、Stage 3 的导航与巡检拍照接入同一个任务中心。启动一次，通过每张订单的 `task_type` 选择搬运或巡检；两类任务共用输入校验、任务号去重、FIFO 队列与持久化账本，同一时间执行一张任务。
-
-站点坐标集中维护，搬运从站点表选择取送位置，巡检按配置路线逐站拍照。修改 YAML 后重新启动，即可使用新的站点和路线。
 
 ## 项目能做什么
 
